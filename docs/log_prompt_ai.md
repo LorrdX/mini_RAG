@@ -15,3 +15,8 @@
 | Tanggal | Anggota | Alat & Versi | Bagian yang Dibantu | Ringkasan Prompt / Tujuan | Cara Verifikasi Mandiri | Berkas Bukti |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-28 | Umar Achmad Nahdi | Gemini (sesuaikan versi model di UI) | Transisi workflow dari Claude ke Gemini (`GEMINI.md`) | Membuat `GEMINI.md` di root proyek dan menyelaraskan rujukan file konteks di `HANDOFF_STATE.md` serta Lampiran A. | Mengecek isi `GEMINI.md` terhadap angka final `chunks_300.jsonl` (1.553), `chunks_600.jsonl` (779), dan status `D17` (`UU_28_2026.pdf`) di `docs/metadata_korpus.csv`. | `GEMINI.md`, `docs/HANDOFF_STATE.md`, `docs/LOG_PROMPT_AI.md` |
+
+### 2026-12-28 — Pekan 12 (Umar)
+- **Alat/Model:** Gemini (web chat)
+- **Bagian yang dibantu:** Penulisan ulang kode `src/index.py` & `src/search.py`, pembuatan skrip pembersihan OCR regex `fix_ocr_uu.py` untuk D17 (`UU_28_2026.txt`) & D11 (`UU_27_2022.txt`), investigasi ruang disk `C:` (`NVIDIA\DXCache`), evaluasi perbandingan hasil retrieval `chunks_300` vs `chunks_600`, penentuan kandidat awal `--min-skor 0.55`, serta pembaruan dokumen handoff & log.
+- **Verifikasi mandiri:** Menjalankan `fix_ocr_uu.py` secara lokal (file asli diamankan ke `data/backup_ocr/`), memotong ulang 20 dokumen (`1.545` / `777` chunk), membangun indeks ChromaDB lokal di `data/index/chroma_db/` dengan `HF_HOME=D:\hf_cache`, lalu menguji kueri in-corpus (D01) dan out-of-corpus (pajak UMKM & PPN marketplace digital) menggunakan `src/search.py`.

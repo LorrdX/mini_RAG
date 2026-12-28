@@ -1,33 +1,33 @@
 === HALAMAN 1 ===
 SALINAN
-PRESII'EN
-REPUBLIK INIX)NESIA
-UNDANG-UNDANG REPTJBLIK INDONESIA
+PRESIDEN
+REPUREPUBLIK INDONESIA
+UNDANG-UNDANG REPUREPUBLIK INDONESIA
 NOMOR 28 TAHUN 2026
 TENTANG
 SATU DATA INDONESIA
 DENGAN RAHMATTUHAN YANG MAHA ESA
-PRESIDEN REPUBLIK INDONESI.A,
-Menimbang a. bahwa untuk mewujudkan tujuan bemegara sebagaimana
-tercanhrm dalam Pembukaan Undang-Undang Dasar
+PRESIDEN REPUREPUBLIK INDONESIA,
+Menimbang a. bahwa untuk mewujudkan tujuan bernegara sebagaimana
+tercantum dalam Pembukaan Undang-Undang Dasar
 Negara Republik Indonesia Tahun 1945,
 negara
 berkewajiban menyelenggarakan pembangunan nasional
 yang melindungi segenap bangsa Indonesia dan seluruh
 tumpah darah Indonesia, memajukan kesejahteraan
-umllm,
+umum,
 mencerdaskan kehidupan bangsa,
 serta
 mewujudkan keadilan sosial;
 b. bahwa penyelenggaraan pembangunan nasional dan
 pemerintahan yang efektif, efisien, transparan, dan
 akuntabel di era transformasi memerlukan dukungan data
-yang akurat, mutakhir, terpadu, arnan,
+yang akurat, mutakhir, terpadu, aman,
 dapat
-dipert nggungiawabkan, serta dapat diakses dan
+dipertanggungjawabkan, serta dapat diakses dan
 dibagipakaikan antarpenyelenggara negara dan pemangku
 kepentingan;
-c. bahwa data mempakan sumber daya strategis nasional
+c. bahwa data merupakan sumber daya strategis nasional
 yang memiliki nilai ekonomi, sosial, dan politik serta
 berkaitan dengan kedaulatan negara,
 sehingga
@@ -36,10 +36,8 @@ pelindungan hak konstitusional warga negara, keamanan
 nasional, dan pengambilan kebijakan publik yang berbasis
 bukti;
 d. bahwa. .
-.
-SK No327307A
 === HALAMAN 2 ===
-REPUBLIK INDONESI,A
+REPUREPUBLIK INDONESIA
 -2-d. bahwa mengenai tata kelola data nasional belum
 terselenggara secara terpadu karena belum ada peraturan
 setingkat undang-undang dan pengaturannya pun masih
@@ -48,25 +46,23 @@ sehingga perlu diatur dengan undang-undang;
 e. bahwa berdasarkan pertimbangan sebagaimana dimaksud
 dalam huruf a, huruf b, huruf c, dan huruf d, perlu
 membentuk Undang-Undang tentang Satu Data Indonesia;
-I
 Mengingat Pasal ayat (3), Pasal 18, Pasal 20, Pasal 21, Pasal 28G
 ayat (1), dan Pasal 33 Undang-Undang Dasar Negara Republik
 IndonesiaTahun 1945;
-Dengan Persetqjuan Bersama
-DEWAN PERWAKII,AN RAKYAT REPUBLIK INDONESIA
+Dengan Persetujuan Bersama
+DEWAN PERWAKILAN RAKYAT REPUREPUBLIK INDONESIA
 dan
-PRESIDEN REPUBLIK INDONESIA
+PRESIDEN REPUREPUBLIK INDONESIA
 MEMUTUSKAN:
 Menetapkan UNDANG-UNDANG TENTANG SATU DATA INDONESIA.
 BAB I
 KETENTUAN UMUM
-Pasal
-1
+Pasal 1
 Dalam Undang-Undang ini yang dimaksud dengan:
 1.
 Data adalah kumpulan fakta atau deskripsi berupa angka,
 karakter, simbol, gambar, video, tanda, isyarat, tulisan,
-suara, dan/ atau bunyi yang merepresentasikan keadaan
+suara, dan/atau bunyi yang merepresentasikan keadaan
 sebenarnya atau menunjukkan suatu ide, objek, ruang,
 dimensi, kondisi, atau situasi dalam bentuk digital dan
 nondigital.
@@ -74,16 +70,14 @@ nondigital.
 adalah sistem tata kelola Data nasional yang dilaksanakan
 secara terpadu, terencana, dan terintegrasi melalui
 penetapan standar Data, metadata, dan kode referensi
-dan/ atau Data induk, untuk menjamin ketersediaan Data
+dan/atau Data induk, untuk menjamin ketersediaan Data
 yang akurat, mutakhir, terpadu, dan
 dapat
-dipertanggungiawabkan, serta dapat diakses dan
+dipertanggungjawabkan, serta dapat diakses dan
 dibagipakaikan dengan tetap menjamin keamanan dan
 kerahasiaan Data, serta kewenangan
 produsen Data.
 3. Data. .
-.
-SK No327308A
 === HALAMAN 3 ===
 -3-3 Data Dasar Nasional yang selanjutnya disingkat DDN
 adalah himpunan Data nasional yang menjadi rujukan
@@ -102,12 +96,12 @@ pelaksanaan, pemantauan, evaluasi, dan pengendalian
 yang wajib didasarkan pada DDN.
 5 Data Desa/ Kelurahan adalah Data yang dihasilkan oleh
 pemerintah desa atau kelurahan sebagai produsen Data
-primer dan menjadi bagran dari DDN yang
+primer dan menjadi bagian dari DDN yang
 menggambarkan kondisi, potensi, dan perkembangan
 desa atau kelurahan dalam rangka penyelenggaraan
 pemerintahan, pelaksanaan pembangunan, pembinaan
 kemasyarakatan, dan pemberdayaan masyarakat.
-6 Data Geospasial adalah Data tentang lokasi geogralis,
+6 Data Geospasial adalah Data tentang lokasi geografis,
 dimensi atau ukuran, dan/atau karakteristik objek alam
 dan/atau buatan manusia yang berada di atas, pada, atau
 di bawah permukaan bumi termasuk Data hidrospasial.
@@ -131,11 +125,9 @@ dapat dijadikan milik daerah sehubungan dengan
 pelaksanaan hak dan kewajiban tersebut.
 Data...
 1O.
-SK No327309A
 === HALAMAN 4 ===
-o
 -4-10. Data Pribadi adalah Data tentang orang perseorangan
-yang teridentifikasi atau dapat diidentifrkasi secara
+yang teridentifikasi atau dapat diidentifikasi secara
 tersendiri atau dikombinasi dengan informasi lainnya baik
 secara langsung maupun tidak langsung melalui sistem
 digital atau nondigital.
@@ -150,7 +142,7 @@ dengan ketentuan dalam Undang-Undang untuk
 digunakan bersama.
 13. Kode Referensi adalah tanda berisi karakter yang
 mengandung atau menggambarkan makna, maksud, atau
-norrna tertentu sebagai rujukan identitas Data yang
+norma tertentu sebagai rujukan identitas Data yang
 bersifat unik.
 14. Standar Data adalah ketentuan mengenai metodologi,
 format, struktur, dan kualitas Data yang digunakan untuk
@@ -161,9 +153,7 @@ interoperabilitas Data.
 format yang baku untuk menggambarkan Data,
 menjelaskan Data, serta memudahkan pencarian,
 penggunaan, dan pengelolaan informasi Data.
-16. SDI yang selanjutnya disebut
-Penyelenggara adalah badan/lembaga/instansi yang
-jawab kepada Presiden.
+16. Penyelenggara SDI yang selanjutnya disebut Penyelenggara adalah badan/lembaga/instansi yang bertanggung jawab kepada Presiden.
 17. Pembina Data adalah instansi pusat yang diberi
 kewenangan melakukan pembinaan terkait Data atau
 instansi daerah yang diberikan penugasan untuk
@@ -182,10 +172,7 @@ dalam penyelenggaraan SDI terhadap Standar Data,
 interoperabilitas Data, keamanan Data, dan prinsip
 kedaulatan Data nasional.
 20. Wali. .
-.
-SK No3273l0A
 === HALAMAN 5 ===
-3
 -5-20. Wali Data Sektoral adalah instansi pusat yang
 bertanggung jawab atas pengelolaan Data sektoral sesuai
 dengan kewenangan sektoralnya.
@@ -226,16 +213,13 @@ atau yang berkaitan dengan warga negara Indonesia guna
 menjamin keamanan nasional, hak privasi warga negara'
 serta kemandirian ekonomi digital berbasis hukum
 nasional.
-28. Tata, Kelola SDI adalah mekanisme secafa
+28. Tata, Kelola SDI adalah mekanisme secara
 sistematis untuk memastikan terselenggaranya SDI secara
 terpadu.
 29. Rencana Induk SDI adalah dokumen yang memuat arah
 kebijakan strategis penyelenggaraan SDI.
 30. Interoperabilitas . .
-.
-SK No 327311A
 === HALAMAN 6 ===
-kl=iEIl"FIIflTIrIe,T
 -6-30. Interoperabilitas Data adalah kemampuan sistem dan
 Data untuk saling terhubung, dipertukarkan, dan
 digunakan secara lintas instansi melalui standar dan
@@ -254,12 +238,12 @@ dalam penyelenggaraan SDL
 SDI untuk
 keterhubungan dan
 1n teroperabilitas serta penyediaan arsitektur,
-infrastruktur, dan layanan Data secErra terpadu,
+infrastruktur, dan layanan Data secara terpadu,
 terintegrasi, aman, dan berkelanjutan sesuai dengan
 Standar Data, Metadata, dan Kode Referensi dan/atau
 Data Induk, serta standar dan protokol yang ditetapkan
 dengan tetap menghormati kewenangan Produsen Data.
-36. Sistem Ihtalog Data Nasional adalah sistem yang
+36. Sistem Katalog Data Nasional adalah sistem yang
 digunakan untuk menyimpan dan mengelola informasi
 tentang Data yang mencakup Standar Data, Metadata, dan
 Kode Referensi dan/atau Data Induk secara terstruktur
@@ -282,8 +266,6 @@ publik, dan pembangunan nasional untuk
 tata kelola pemerintahan yang efektif, efisien, transparan,
 akuntabel, aman, dan berbasis Data.
 40. Instansi . .
-.
-SK No327312A
 === HALAMAN 7 ===
 -7
 -
@@ -316,13 +298,13 @@ masyarakat hukum yang memiliki batas wilayah yang
 berwenang untuk mengatur dan mengurus urusan
 pemerintahan, kepentingan masyarakat setempat
 berdasarkan prakarsa masyarakat, hak asal usul,
-dan/ atau hak tradisional yang diakui dan dihormati dalam
+dan/atau hak tradisional yang diakui dan dihormati dalam
 sistem pemerintahan Negara Kesatuan Republik
 Indonesia.
 48. Kelurahan adalah wilayah kerja lurah sebagai perangkat
 daerah kabupaten kota.
 /
-49. Setiap Orang adalah orang perorErngan atau korporasi.
+49. Setiap Orang adalah orang perorangan atau korporasi.
 50. Korporasi adalah badan hukum yang berbentuk perseroan
 terbatas, yayasan, koperasi, badan usaha milik negara,
 badan usaha milik daerah, atau yang disamakan dengan
@@ -335,9 +317,7 @@ perundang-undangan.
 organisasi tan, organisasi internasional,
 perguruan tinggi, media massa, dan mitra pembangunan.
 BABII...
-SK No326666A
 === HALAMAN 8 ===
-TI{f rf:TTIIITIF.T-III+{A
 -8-BAB II
 ASAS, TUJUAN, DAN EKOSISTEM SATU DATA INDONESIA
 Pasal 2
@@ -351,7 +331,7 @@ keamanan dan pelindungan;
 d.
 ketahanan;
 e.
-kemuta}hiran Data;
+kemutakhiran Data;
 f.
 keterandalan;
 g.
@@ -366,31 +346,25 @@ k.
 adil dan inklusif.
 Pasal 3
 Penyelenggaraan SDI bertujuan:
-a. DDN sebagai rujukan utama Perencanaan
-nasional dan daerah;
+a. menghasilkan DDN sebagai rujukan utama Perencanaan Pembangunan nasional dan daerah;
 b. mewujudkan tata kelola Data nasional yang akurat,
 mutakhir, terpadu, aman, dapat dipertanggungjawabkan,
 berdaulat, serta dapat diakses dan dibagipakaikan
 antarpenyelenggErra negara dan pemangku kepentingan;
-c. Pemerintahan Berbasis Digital yang efisien,
-transparan, dan akuntabel;
-d. kesejahteraan masyarakat melalui
-pelayanan publik,
-kemandirian, dan daya saing bangsa;
+c. mewujudkan Pemerintahan Berbasis Digital yang efisien, transparan, dan akuntabel;
+d. meningkatkan kesejahteraan masyarakat melalui peningkatan pelayanan publik, pemberdayaan, kemandirian, dan daya saing bangsa;
 e. menjamin pelindungan hak konstitusional warga negara
 dan penduduk atas privasi, Data Pribadi, dan akses
 terhadap informasi publik sesuai dengan ketentuan
 peraturan perundang-undangan;
 f. memperkuat Kedaulatan Data Nasional sebagai fondasi
 ketahanan nasional;
-g. memperkuat In Data dan pengakuan
-terhadap peran Desa/Kelurahan dalam produksi Data; dan
+g. memperkuat Interoperabilitas Data dan pengakuan terhadap peran Desa/Kelurahan dalam produksi Data; dan
 h. memastikan setiap warga negara dan penduduk terdata,
 terlayani, dan terlindungi secara proporsional dalam
 kebijakan publik.
 4...
 Pasal
-SK No327314A
 === HALAMAN 9 ===
 I.,]
 -9-Pasal 4
@@ -400,7 +374,7 @@ a. Tata Kelola SDI;
 b. DDN;
 c. Penyelenggara SDI;
 d. pengguna Data;
-e. Standar Data, Metadata, dan Kode Referensi dan/ atau
+e. Standar Data, Metadata, dan Kode Referensi dan/atau
 Data Induk;
 f. Interoperabilitas Data;
 g. Infrastruktur SDI;
@@ -410,10 +384,10 @@ manajemen risiko;
 j.
 keamanan dan pelindungan Data;
 k. pendanaan dan pemberian insentif;
-l. pembinaan, pengawasErn, evaluasi, dan akuntabilitas;
+l. pembinaan, pengawasan, evaluasi, dan akuntabilitas;
 m. penyelesaian sengketa; dan
 n. partisipasi masyarakat.
-l2l Ekosistem penyelenggaraan SDI sebagaimana dimaksud
+(2) Ekosistem penyelenggaraan SDI sebagaimana dimaksud
 pada ayat (1) merupakan satu kesatuan Sistem SDI yang
 terpadu sesuai dengan Standar Keamanan Data dan
 berkelanjutan.
@@ -422,9 +396,7 @@ Pasal 5
 Setiap Data yang dikelola dalam ekosistem SDI wajib
 tunduk pada Kedaulatan Data Nasional dan yurisdiksi
 hukum Indonesia.
-(21 Kedaulatan Data Nasional sebagaimana dimaksud pada
-ayat (1) lagian tidak terpisahkan dari
-penyelenggaraan SDI.
+(2) Kedaulatan Data Nasional sebagaimana dimaksud pada ayat (1) merupakan bagian tidak terpisahkan dari penyelenggaraan SDI.
 BAB III
 TATA KEIOLA SATU DATA INDONESIA
 Bagian Kesatu
@@ -433,11 +405,10 @@ Pasal 6
 (1) Dalam penyelenggaraan SDI, setiap Instansi Pusat,
 Instansi Daerah, Pemerintah Desa/Kelurahan, Korporasi,
 dan Pihak Lain harus mengikuti Tata Kelola SDI.
-(21 Tata Kelola SDI sebagaimana dimaksud pada ayat (l)
+(2) Tata Kelola SDI sebagaimana dimaksud pada ayat (l)
 terdiri atas:
 a.
 Rencana
-SK No327315A
 === HALAMAN 10 ===
 - 10-a.
 Rencana Induk SDI;
@@ -457,7 +428,7 @@ Pasal 7
 SDI yang terpadu dan berkesinambungan secara nasional
 untuk mendukung pencapaian visi, misi, dan arah
 pembangunan nasional.
-(2t Rencana Induk SDI merupakan bagan integral dari
+(2) Rencana Induk SDI merupakan bagan integral dari
 rencana pembangunan jangka panjang nasional.
 (3) Menteri menyusun Rencana Induk SDI yang berkoordinasi
 dengan Instansi Pusat terkait.
@@ -482,30 +453,25 @@ sistem Interoperabilitas Data; dan
 b.
 Infrastruktur SDI.
 (2) Arsitektur...
-SK No327316A
 === HALAMAN 11 ===
-(21 Arsitektur SDI disusun secara terpadu dan dapat
-dimutalhirkan secara berkala atau sewaktu-waktu sesuai
+(2) Arsitektur SDI disusun secara terpadu dan dapat
+dimutakhirkan secara berkala atau sewaktu-waktu sesuai
 kebutuhan dalam rangka mendukung pencapaian visi,
 misi, dan arah pembangunan nasional, serta Rencana
 Induk SDL
-(3) men5rusun Arsitektur SDI yang
-berkoordinasi dengan Instansi Pusat terkait.
+(3) Penyelenggara menyusun Arsitektur SDI yang berkoordinasi dengan Instansi Pusat terkait.
 Bagian Keempat
 Manajemen Satu Data Indonesia
 Pasal 9
 (1)
 Manajemen SDI bertujuan untuk kualitas
 penyelenggaraan SDI.
-(21 Manajemen SDI sebagaimana dimaksud pada ayat (1)
-paling sedikit meliputi:
-a.
-manajemen Data;
-b.
-manajemen risiko; dan
-c
+(2) Manajemen SDI sebagaimana dimaksud pada ayat (1) paling sedikit meliputi:
+a. manajemen Data;
+b. manajemen risiko; dan
+c. manajemen perubahan.
 (3)
-Manajemen Data sebagaimana dima}sud pada ayat (2)
+Manajemen Data sebagaimana dimaksud pada ayat (2)
 huruf a dilakukan melalui serangkaian proses pengelolaan
 terhadap paling sedikit:
 a.
@@ -515,15 +481,15 @@ Kode Referensi dan/atau Data Induk; dan
 c.
 kualitas Data.
 (4)
-Manajemen risiko sebagaimana dimaksud pada ayat (21
+Manajemen risiko sebagaimana dimaksud pada ayat (2)
 huruf b dilakukan melalui serangkaian proses yang
 terencana dan terukur dalam rangka mengelola dan
 risiko yang dapat berpengaruh pada
 SDI.
 (5) Manajemen perubahan sebagaimana dimaksud pada
-ayat (21 huruf c dilakukan melalui serangkaian proses
+ayat (2) huruf c dilakukan melalui serangkaian proses
 yang terencana dan terukur dalam rangka mengelola
-perubahan dengan tqjuan untuk meningkatkan kualitas
+perubahan dengan tujuan untuk meningkatkan kualitas
 penyelenggaraan SDI.
 Bagian Kelima
 Siklus Satu Data Indonesia
@@ -531,8 +497,6 @@ Pasal 10
 SDI secara sistematis, terintegrasi, dan
 berkelanjutan melalui Siklus SDI yang meliputi:
 a. perencanaan . .
-.
-SK No327317A
 === HALAMAN 12 ===
 -t2-a. perencanaan;
 b. pengumpulan;
@@ -546,9 +510,9 @@ Pasal 11
 Perencanaan sebagaimana dimaksud dalam Pasal 10 huruf a
 meliputi:
 a.
-pen5rusunan daftar kebutuhan Data;
+penyusunan daftar kebutuhan Data;
 b. pengindikasian Standar Data, Metadata, dan Kode
-Referensi dan/ atau Data Induk; dan
+Referensi dan/atau Data Induk; dan
 c.
 penetapan Data prioritas nasional.
 Pasal 12
@@ -557,11 +521,11 @@ huruf b merupakan proses menghasilkan dan/atau
 memperoleh Data oleh Produsen Data.
 (2) Produsen Data sebagaimana dimaksud pada ayat (1) wajib
 memenuhi Standar Data, Metadata, dan Kode Referensi
-dan/ atau Data Induk sebagaimana dimaksud dalam
+dan/atau Data Induk sebagaimana dimaksud dalam
 ll
 Pasal hurufb.
 Pasal 13
-Pemeriksaan sebagaimana dimaksud dalam Pasal 1O huruf c
+Pemeriksaan sebagaimana dimaksud dalam Pasal 10 huruf c
 merupakan proses verifikasi dan validasi terhadap:
 a.
 kualitas Data;
@@ -571,21 +535,18 @@ Referensi dan/atau Data Induk; dan
 c.
 Interoperabilitas Data.
 Pasal 14
-sebagaimana dimaksud dalam Pasal 1O huruf d
+Penghimpunan sebagaimana dimaksud dalam Pasal 10 huruf d
 merupakan proses integrasi, konsolidasi, dan/atau pengolahan
 hasil pengumpulan sebagaimana dimaksud dalam Pasal 12.
 Pasal 15
-Penyimpanan sebagaimana dimaksud dalam Pasal lO huruf e
+Penyimpanan sebagaimana dimaksud dalam Pasal 10 huruf e
 merupakan proses penyimpanan Data yang sesuai dengan
 Kedaulatan Data Nasional.
 Pasal 16. .
-.
-SK No327318A
 === HALAMAN 13 ===
-x
 -13-Pasal 16
 (1)
-Penyebarluasan sebagaimana dimaksud dalam Pasal 1O
+Penyebarluasan sebagaimana dimaksud dalam Pasal 10
 huruf f merupakan:
 a.
 pemberian akses Data;
@@ -593,11 +554,11 @@ b.
 pendistribusian Data; dan/atau
 c. pertukaran Data atau bagi-pakai Data melalui
 mekanisme Interoperabilitas Data.
-(21 Penyebarluasan sebagaimana dimaksud pada ayat (1)
+(2) Penyebarluasan sebagaimana dimaksud pada ayat (1)
 dapat dilakukan melalui portal SDI sebagai gerbang
 diseminasi nasional.
 Pasal 17
-sebagaimana dimaksud dalam Pasal 10 huruf g
+Penggunaan dan pemanfaatan sebagaimana dimaksud dalam Pasal 10 huruf g
 merupakan proses pemanfaatan Data oleh pengguna Data
 berdasarkan:
 a.
@@ -605,18 +566,18 @@ klasifikasi Data;
 b.
 kewenangan;
 c.
-tqjuan penggunaan dan pemanfaatan; dan
+tujuan penggunaan dan pemanfaatan; dan
 d.
 ketentuan pelindungan Data dan pembatasan akses.
 Pasal 18
 (1)
-Penyebarluasan sebagaimana dimaksud dalam Pasal 1O
+Penyebarluasan sebagaimana dimaksud dalam Pasal 10
 huruf f serta penggunaan dan pemanfaatan sebagaimana
 dimaksud dalam Pasal 10 huruf g tidak memerlukan nota
-kesepahaman, perjanjian kerja sama, dan/ atau dokumen
+kesepahaman, perjanjian kerja sama, dan/atau dokumen
 pernyataan sepanjang dilakukan dalam kerangka SDI dan
 memenuhi Standar Keamanan Data.
-(21 Penyebarluasan serta penggunaan dan
+(2) Penyebarluasan serta penggunaan dan
 sebagaimana dimaksud pada ayat (1) dilakukan
 berdasarkan klasifikasi Data.
 Pasal 19
@@ -624,20 +585,15 @@ Pasal 19
 nasional berdasarkan kriteria objektif urgensi
 pembangunan, dampak lintas sektoral, dan skala
 kepentingan strategis.
-(21 Data prioritas nasional sebagaimana dimaksud pada
+(2) Data prioritas nasional sebagaimana dimaksud pada
 ayat (1) harus tersedia dan dapat diakses dalam
 penyelenggaraan SDI.
-(3) Data prioritas nasional sebagaimana dimaksud pada
-ayat (1) dilakukan dalam rangka
-pemerintahan berbasis Data untuk mendukung:
+(3) Data prioritas nasional sebagaimana dimaksud pada ayat (1) dilakukan dalam rangka penyelenggaraan pemerintahan berbasis Data untuk mendukung:
 a. Perencanaan . .
-.
-SK No327324A
 === HALAMAN 14 ===
-FtrDtrET[IlTI'IEtrIItrtr
 -t4-a.
 Perencanaan Pembangunan nasional dan daerah;
-b. penyusunan kebljakan frskal dan penganggaran
+b. penyusunan kebijakan fiskal dan penganggaran
 negara;
 c. pelaksanaan program pembangunan dan pelayanan
 publik;
@@ -648,9 +604,9 @@ f. mitigasi ancaman kedaulatan dan ketahanan
 nasional;
 transformasi digital;
 c.
-h. keadaan tertentu; dan/ atau
+h. keadaan tertentu; dan/atau
 i. kebutuhan strategis nasional lainnya.
-Pasal 2O
+Pasal 20
 Ketentuan lebih lanjut mengenai Tata Kelola SDI sebagaimana
 dimaksud dalam Pasal 6 sampai dengan Pasal 19 diatur dalam
 Peraturan Pemerintah.
@@ -670,20 +626,18 @@ b.
 penyusunan kebijakan fiskal dan penganggaran negara;
 c. pelaksanaan program pembangunan dan pelayanan publik;
 d. pengendalian dan evaluasi kebijakan publik;
-e. distribusi bantuan sosial dan progrErm pelindungan sosial;
+e. distribusi bantuan sosial dan program pelindungan sosial;
 f.
 pengelolaan sumber daya strategis nasional;
 g.
 mitigasi ancaman kedaulatan dan ketahanan nasional;
 h.
 penyelenggaraan transformasi digital;
-keadaan tertentu; dan/ atau
+keadaan tertentu; dan/atau
 1.
 j.
 kebutuhan strategis nasional lainnya.
 Bagian Kedua . .
-.
-SK No327325A
 === HALAMAN 15 ===
 -15-Bagian Kedua
 Kriteria dan Penetapan
@@ -691,13 +645,13 @@ Pasal 22
 (1) Data yang ditetapkan sebagai DDN harus memenuhi
 kriteria:
 a. mempunyai nilai strategis yang dapat digunakan
-untuk kepentingan nasional dan/ atau berdampak
+untuk kepentingan nasional dan/atau berdampak
 lintas wilayah;
 b. menjadi dasar perumusan kebijakan pembangunan
 nasional; dan
 c. memenuhi Standar Data, Metadata, dan Kode
-Referensi dan/ atau Data Induk.
-(21
+Referensi dan/atau Data Induk.
+(2)
 DDN merupakan begian yang tidak terpisahkan dari Data
 prioritas nasional yang telah memenuhi kriteria
 sebagaimana dimaksud pada ayat (1).
@@ -707,10 +661,10 @@ Penetapan Data sebagai DDN ditetapkan oleh Menteri.
 Penetapan Data sebagai DDN sebagaimana dimaksud
 pada ayat (3) dilaksanakan melalui mekanisme koordinasi
 yang melibatkan Instansi Pusat, Instansi Daerah,
-dan/ atau Pemerintah Desa/ Kelurahan secara transparan,
+dan/atau Pemerintah Desa/ Kelurahan secara transparan,
 objektif, akuntabel, dan partisipatif.
 Bagian Ketiga
-Klasterisasi, Klasifrkasi, dan Jenis Data Dasar Nasional
+Klasterisasi, Klasifikasi, dan Jenis Data Dasar Nasional
 Pasal 23
 (1)
 DDN dikelompokkan dalam klaster berdasarkan sektor
@@ -721,18 +675,15 @@ c, ekonomi;
 d. fiskal;
 e. pertahanan dan keamanan; dan
 f. sumber daya alam dan lingkungan hidup.
-(21 Klaster DDN dievaluasi secara berkala untuk
+(2) Klaster DDN dievaluasi secara berkala untuk
 dengan perkembangan kebutuhan
-pembangu.nan nasional.
+pembangunan nasional.
 (3)
 Evaluasi sebagaimana dimaksud pada ayat (2) dilakukan
 melalui mekanisme koordinasi nasional dalam
 penyelenggaraan SDI.
 (4) Perubahan . .
-.
-SK No327326A
 === HALAMAN 16 ===
-n
 -t6-
 (4)
 Perubahan klaster DDN dilakukan berdasarkan hasil
@@ -741,11 +692,11 @@ tetap memperhatikan kriteria DDN sebagaimana
 dimaksud dalam Pasal 22.
 Pasal 24
 (1)
-DDN diklasifrkasikan berdasarkan tingkat keterbukaan
+DDN diklasifikasikan berdasarkan tingkat keterbukaan
 dan tingkat pelindungan untuk menjamin kepastian
 akses, pelindungan hak warga negara, nilai strategis, dan
 kepentingan strategis nasional.
-(21 Klasifrkasi DDN sebagaimana dimaksud pada ayat (1)
+(2) Klasifikasi DDN sebagaimana dimaksud pada ayat (1)
 terdiri atas:
 a.
 Data terbuka;
@@ -756,11 +707,11 @@ Data tertutup.
 (3) Data terbuka sebagaimana dimaksud pada ayat (2)
 huruf a merupakan Data yang dapat diakses dan
 digunakan oleh publik secara luas, tidak mengandung
-informasi yang dapat mengErncam keamanan nasional,
+informasi yang dapat mengancam keamanan nasional,
 ketertiban umum, fungsi pemerintahan, melanggar
 privasi, atau mengganggu infrastruktur vital.
-(41 Data terbatas sebagaimana dimaksud pada ayat
-l2l
+(4) Data terbatas sebagaimana dimaksud pada ayat
+(2)
 huruf b merupakan Data yang tidak dapat dibuka secara
 bebas, akses dan penggunaannya dibatasi karena
 mengandung informasi yang berpotensi menimbulkan
@@ -770,7 +721,7 @@ disalahgunakan, sehingga aksesnya wajib melalui
 mekanisme otorisasi dan pengamanan tertentu.
 (5)
 Data tertutup sebagaimana dimaksud pada ayat (2)
-huruf c merupakan Data yang akses dan penggunErannya
+huruf c merupakan Data yang akses dan penggunaannya
 dibatasi secara ketat karena informasi
 rahasia, yang jika dibuka akan menimbulkan risiko tinggi
 terhadap keamanan nasional, pertahanan, diplomasi,
@@ -787,10 +738,7 @@ Data Geospasial;
 c.
 Data Keuangan Negara;
 d. Data . .
-.
-SK No327327A
 === HALAMAN 17 ===
-tN
 -17-d.
 Data kependudukan;
 e.
@@ -804,13 +752,13 @@ sebagaimana dimaksud dalam Pasal 21 sampai dengan
 Pasal 25 diatur dalam Peraturan Pemerintah.
 BAB V
 PENYELENGGARAAN SATU DATA INDONESIA
-Bagran Kesatu
+Bagian Kesatu
 Umum
 Pasal2T
 (1)
 Penyelenggaraan SDI dilaksanakan oleh Penyelenggara
 yang berkoordinasi dengan Menteri.
-(21 Dalam melaksanakan tugasnya, Penyelenggara
+(2) Dalam melaksanakan tugasnya, Penyelenggara
 a.
 Pembina Data;
 b.
@@ -823,17 +771,14 @@ Penyelenggara, Pembina Data, Produsen Data, dan Wali
 Data sebagaimana dimaksud dalam Pasal 27
 melaksanakan tugas dan fungsi sesuai dengan
 kewenangan masing-masing secara koordinatif.
-(21 Penyelenggara, Pembina Data, Produsen Data, dan Wali
+(2) Penyelenggara, Pembina Data, Produsen Data, dan Wali
 Data sebagaimana dimaksud pada ayat (1) bertanggung
 jawab atas keamanan, kerahasiaan, dan integritas Data
 sesuai dengan kewenangan.
-Bagran Kedua . .
-.
-SK No327328A
+Bagian Kedua . .
 === HALAMAN 18 ===
-n
--18-lagian Kedua
-Pemb"Eiran Kewenangan
+-18-Bagian Kedua
+Pembagian Kewenangan
 Paragraf
 1
 Kewenangan Pemerintah Pusat
@@ -844,7 +789,7 @@ memutakhirkan, memanfaatkan, dan
 menyebarluaskan Data yang menjadi
 sesuai dengan ketentuan peraturan
 undangan.
-(21 Pengelolaan Data sebagaimana dimaksud pada ayat (1)
+(2) Pengelolaan Data sebagaimana dimaksud pada ayat (1)
 dilaksanakan sesuai dengan Siklus SDI, Standar Data,
 Metadata, dan Kode Referensi dan/atau Data Induk.
 Pasal 30
@@ -864,21 +809,18 @@ Pemerintah Daerah berwenang mengelola,
 memutakhirkan, menyediakan, dan memanfaatkan Data
 sesuai dengan urusan pemerintahan yang menjadi
 (2) Pengelolaan Data sebagaimana dimaksud pada ayat (1)
-dilalsanakan dalam kerangka Interoperabilitas Data dan
+dilaksanakan dalam kerangka Interoperabilitas Data dan
 terintegrasi dalam SDL
 (3) Pemerintah . .
-.
-SK No327329A
 === HALAMAN 19 ===
-o
 _ 19_
 (3) Pemerintah Daerah layanan Data
 untuk mendukung Perencanaan Pembangunan daerah,
-pen5rusunan kebljakan daerah, dan pelayanan publik.
+penyusunan kebijakan daerah, dan pelayanan publik.
 (4) Pemerintah Daerah melakukan koordinasi antarperangkat
 daerah dan pemangku kepentingan di daerah untuk
 menjamin konsistensi, integrasi, dan kualitas Data.
-(5) Pemerintah Daerah men5rusun Data prioritas daerah
+(5) Pemerintah Daerah menyusun Data prioritas daerah
 dengan merujuk pada Data prioritas
 nasional
 sebagaimana dimaksud dalam Pasal 11 huruf c dan
@@ -889,20 +831,20 @@ Pasal 34
 Data yang dihasilkan oleh Pemerintah Daerah terintegrasi
 dalam ekosistem SDI melalui mekanisme Interoperabilitas
 Data.
-(21 Integrasi sebagaimana dimaksud pada ayat (1)
+(2) Integrasi sebagaimana dimaksud pada ayat (1)
 Standar Data, Metadata, dan Kode
-Referensi dan/ atau Data Induk, dan mekanisme
+Referensi dan/atau Data Induk, dan mekanisme
 Interoperabilitas Data.
 (3) Integrasi sebagaimana dimaksud pada ayat (1) tidak
 mengalihkan kewenangan pengelolaan Data dari instansi
 Produsen Data.
 Pasal 35
 (1)
-Pemerintah Daerah wajib menggunalan Sstandar Data,
-Metadata, dan Kode Referensi dan/ atau Data Induk, serta
+Pemerintah Daerah wajib menggunakan Standar Data,
+Metadata, dan Kode Referensi dan/atau Data Induk, serta
 mekanisme Interoperabilitas Data dalam penyelenggaraan
 SDI.
-(21 Pemerintah Daerah wajib:
+(2) Pemerintah Daerah wajib:
 a. menjamin kualitas, kelengkapan, kemutakhiran,
 keterandalan, dan akuntabilitas Data yang dihasilkan;
 b.
@@ -913,10 +855,7 @@ interoperabel.
 (3) Data yang dihasilkan wajib memenuhi Standar Data
 untuk menjamin keterpaduan dan interoperabilitas.
 Paragraf3. .
-.
-SK No327330A
 === HALAMAN 20 ===
-EI{Irf:ITftTIfdrItrF{A
 -20-Paragraf 3
 Kewenangan Pemerintah Desa atau Kelurahan
 Pasal 36
@@ -925,7 +864,7 @@ berwenang
 memproduksi dan mengelola Data pada tingkat wilayah
 administratif Desa atau Kelurahan sesuai dengan
 ketentuan peraturan perundang-undangan.
-(21 Pemerintah Desa atau Kelurahan menghasilkan Data
+(2) Pemerintah Desa atau Kelurahan menghasilkan Data
 Desa/Kelurahan.
 (3)
 Kelurahan melaksanakan pengelolaan Data sesuai dengan
@@ -945,7 +884,7 @@ Partisipasi masyarakat sebagaimana dimaksud dalam
 Pasal 36 ayat (4) dilaksanakan melalui musyawarah
 Desa/Kelurahan untuk menetapkan Data Desa atau
 Kelurahan.
-(21 Musyawarah Data Desa/Kelurahan sebagaimana
+(2) Musyawarah Data Desa/Kelurahan sebagaimana
 (l)
 dimaksud pada ayat dilaksanakan sesuai dengan
 ketentuan peraturan perundang-undangan.
@@ -968,27 +907,26 @@ sebagaimana dimaksud dalam Pasal 33 sampai dengan
 Pasal 35 berlaku secara mutatis mutandis terhadap
 pengelolaan Data Pemerintah Desa/ Kelurahan.
 BagianKetiga...
-SK No327331A
 === HALAMAN 21 ===
 -21-Bagian Ketiga
 Pasal 39
-(t) Penyelenggara berperan sebagai koordinator SDI dalam
+(1) Penyelenggara berperan sebagai koordinator SDI dalam
 mewujudkan koordinasi dalam penyelenggaraan SDI
 sesuai dengan ketentuan Undang-Undang ini.
-(2t Penyelenggara bersifat koordinatif, normatif, dan fasilitatif.
+(2) Penyelenggara bersifat koordinatif, normatif, dan fasilitatif.
 (3) Penyelenggara melaksanakan tugas koordinasi,
-perumusErn, penetapan, dan pelaksanaan kebijakan
+perumusan, penetapan, dan pelaksanaan kebijakan
 penyelenggaraan SDI.
 (4)
 Dalam melaksanakan tugas sebagaimana dimaksud pada
 ayat (3), Penyelenggara melaksanakan fungsi:
 a. penyelenggaraan SDI;
-b. menetapkan pedoman penJ rsunan Kode Referensi
+b. menetapkan pedoman penyusunan Kode Referensi
 dan/atau Data Induk;
 c.
 mengintegrasikan Standar Data dan Metadata;
 d. memastikan Interoperabilitas Data antarinstansi
-pemerintah dan/ atau instansi nonpemerintah;
+pemerintah dan/atau instansi nonpemerintah;
 e.
 melakukan pengawasan terhadap kepatuhan Instansi
 Pemerintah dan nonpemerintah dalam melaksanakan
@@ -998,12 +936,12 @@ penyelenggaraan SDI.
 (5) Dalam melaksanakan tugas dan fungsi sebagaimana
 dimaksud pada ayat (3) dan ayat (41, Penyelenggara
 berwenang:
-a. penyusunan dan penerapcrn
-pedoman serta Kode Referensi dan/ atau Data Induk;
+a. penyusunan dan penerapan
+pedoman serta Kode Referensi dan/atau Data Induk;
 b. menetapkan dan memfasilitasi protokol
 Data;
 c.
-merekomendasikan standar biaya untuk penggunEran
+merekomendasikan standar biaya untuk penggunaan
 Data terbatas;
 d. melakukan pemantauan dan evaluasi terhadap
 penerapan Standar Data dan Metadata;
@@ -1016,31 +954,29 @@ g.
 memfasilitasi mediasi dalam penyelesaian sengketa
 SDI.
 (6) Dalam . .
-.
-SK No 327332 A
 === HALAMAN 22 ===
 IIK
 (6) Dalam melaksanakan tugas dan fungsi sebagaimana
 dimaksud pada ayat (3) dan ayat(41, Penyelenggara dapat
 membentuk unit kerja sesuai ketentuan peraturan
 perundang-undangan.
-(71 Dalam melaksanalan tugas dan fungsi sebagaimana
+(7) Dalam melaksanakan tugas dan fungsi sebagaimana
 dimaksud pada ayat (3) dan ayat (4), Penyelenggara
 didukung oleh sumber daya manusia SDI yang kompeten.
 (8)
 Ketentuan lebih lanjut mengenai organisasi, tugas, fungsi,
 wewenang, dan sumber daya manusia Penyelenggara
 diatur dengan Peraturan Presiden.
-Bagran Keempat
+Bagian Keempat
 Pembina Data
-Pasal 4O
+Pasal 40
 (1)
 Pembina Data dalam penyelenggaraan SDI terdiri atas:
 a.
 Pembina Data pusat; dan
 b.
 Pembina Data daerah.
-(21 Pembina Data pusat sebagaimana dimaksud pada ayat (1)
+(2) Pembina Data pusat sebagaimana dimaksud pada ayat (1)
 huruf a terdiri dari:
 a. Pembina Data Statistik yaitu badan yang
 melaksanakan tugas pemerintahan di bidang statistik;
@@ -1065,16 +1001,14 @@ Pembina Data pusat lainnya.
 Pembina Data pusat sebagaimana dimaksud pada ayat (2)
 bertugas:
 a.
-SK No327333A
 === HALAMAN 23 ===
-n
 -23-a. penetapan Standar Data serta
 struktur dan format Metadata yang berlaku lintas
-Instansi Pusat dan/ atau Instansi Daerah bersama
+Instansi Pusat dan/atau Instansi Daerah bersama
 Penyelenggara;
 b. mengintegrasikan Standar Data dan Metadata sesuai
 dengan kewenangan masing-masing ke dalam Sistem
-Iktalog Data Nasional;
+Katalog Data Nasional;
 c. memberikan rekomendasi dalam perencanaan Data
 sesuai dengan bidangnya masing-masing;
 d. melakukan terhadap kualitas Data yang
@@ -1085,37 +1019,35 @@ Standar Data dan Metadata sesuai bidangnya masing-masing.
 (4) Pembina Data daerah sebagaimana dimaksud pada
 ayat (1) huruf b disesuaikan dengan struktur dan tata
 kelola organisasi pemerintahan daerah.
-(5) Pembina Data daerah sebagaimana dimalsud pada
+(5) Pembina Data daerah sebagaimana dimaksud pada
 ayat (4) bertugas:
 a. membina penerapan Standar Data, Metadata, dan
-Kode Referensi dan/ atau Data Induk di daerah sesuai
+Kode Referensi dan/atau Data Induk di daerah sesuai
 dengan bidangnya masing-masing;
 b. memberikan rekomendasi dalam perencanaan
 pengumpulan Data di daerah sesuai dengan bidangnya
-maslng-masmg;
+masing-masing;
 c. melakukan terhadap kualitas Data yang
 berlaku di daerah sesuai dengan bidangnya masing-masing; dan
-d. melakukan harmonisasi dan pembinaan penerapzrn
+d. melakukan harmonisasi dan pembinaan penerapan
 Standar Data dan Metadata di daerah sesuai
 bidangnya masing-masing.
 (6)
 Pembina Data pusat lainnya sebagaimana dimaksud pada
-ayat (21 huruf g ditetapkan oleh Presiden berdasarkan
+ayat (2) huruf g ditetapkan oleh Presiden berdasarkan
 usulan Instansi Pusat setelah memperoleh rekomendasi
 dari Menteri sesuai dengan kebutuhan penyelenggaraan
 SDI.
-(71 Pembina Data untuk Data lainnya sebagaimana dimaksud
+(7) Pembina Data untuk Data lainnya sebagaimana dimaksud
 pada ayat (2) huruf g menetapkan Standar Data serta
 struktur dan format baku Metadata yang diatur dalam
 peraturan menteri, peraturan lembaga, atau peraturan
 badan/ lembaga/ instansi.
 Bagtan Kelima . .
-.
-SK No327334A
 === HALAMAN 24 ===
 PRESIDEN
-REPUBLIK INDONESIA
--24-Bagan Ketma
+REPUREPUBLIK INDONESIA
+-24-Bagian Kelima
 Produsen Data
 Pasal 41
 (1)
@@ -1129,7 +1061,7 @@ lembaga negara;
 d.
 lembaga nonstruktural;
 e.
-lemboga pemerintah lainnya;
+lembaga pemerintah lainnya;
 f.
 perangkat daerah provinsi;
 g.
@@ -1141,7 +1073,7 @@ Setiap Orang; dan
 j.
 Pihak Lain yang diberi kewenangan berdasarkan
 ketentuan peraturan perundang-undangan.
-(21 Produsen Data menghasilkan dan mengelola Data
+(2) Produsen Data menghasilkan dan mengelola Data
 berdasarkan kewenangan masing-masing sesuai dengan
 ketentuan peraturan perundang-undangan.
 (3)
@@ -1149,15 +1081,15 @@ Produsen Data dalam menghasilkan dan mengelola Data
 sebagaimana dimaksud pada ayat (2) wajib menerapkan
 Standar Data, Metadata, dan Kode Referensi dan/atau
 Data Induk serta Standar Keamanan Data.
-(4) Produsen Data wqiib menjamin keabsahan, kualitas,
+(4) Produsen Data wajib menjamin keabsahan, kualitas,
 keterandalan, dan integritas Data yang dihasilkannya.
-Bagran Keenam
+Bagian Keenam
 Produsen Data Geospasial
 Pasal 42
 (1) Data Geospasial diproduksi oleh Instansi Pemerintah
 sesuai dengan kewenangan yang diatur dalam peraturan
 perundang-undangan.
-(21 Produksi Data Geospasial dilaksanakan berdasarkan
+(2) Produksi Data Geospasial dilaksanakan berdasarkan
 Standar Data, Metadata, dan Kode Referensi dan/atau
 Data Induk serta mengacu pada informasi geospasial
 dasar yang ditetapkan oleh Pembina Data Geospasial.
@@ -1166,7 +1098,6 @@ mekanisme koordinasi dengan Pembina Data Geospasial
 sebagaimana dimaksud pada ayat (2).
 43...
 Pasal
-SK No327335A
 === HALAMAN 25 ===
 -25-Pasal 43
 (1) Tentara Nasional Indonesia yang terdiri dari Angkatan
@@ -1176,7 +1107,7 @@ Produsen Data Geospasial, Data hidrospasial, Data
 terestrial, dan Data atmosfer dalam rangka
 negara sesuai dengan
 ketentuan peraturan perundang-undangan.
-(21 Data Geospasial yang dihasilkan oleh instansi
+(2) Data Geospasial yang dihasilkan oleh instansi
 sebagaimana dimaksud pada ayat (1) merupakan Data
 Geospasial tematik sesuai dengan tugas dan
 kewenangannya dan dapat dimanfaatkan sebagai peta
@@ -1208,20 +1139,18 @@ e.
 peta topografi.
 Bagian Ketqjuh
 Produsen Data Statistik
-.
 Pasal 44
 (1)
 Data Statistik diproduksi oleh Produsen Data Statistik
 sesuai dengan kewenangan dan mekanisme sebagaimana
 diatur dalam ketentuan peraturan
 undangan.
-(21 Produksi Data Statistik dilaksanakan berdasarkan
+(2) Produksi Data Statistik dilaksanakan berdasarkan
 Standar Data, Metadata, dan Kode Referensi dan/atau
 Data Induk yang ditetapkan oleh badan yang
 menyelenggarakan tugas pemerintahan di bidang statistik.
 45...
 Pasal
-SK No327336A
 === HALAMAN 26 ===
 -26-Pasal 45
 (1)
@@ -1229,8 +1158,8 @@ Data Statistik sebagaimana dimaksud dalam Pasal 44
 ayat (1) dimanfaatkan untuk memenuhi kepentingan
 Instansi Pusat, Pemerintah Daerah, Pemerintah Desa, dan
 pemangku kepentingan dalam mendukung pencapalan
-sasarErn visi dan indikator utama pembangunan nasional.
-(21 Data Statistik sebagaimana dimaksud pada ayat (1)
+sasaran visi dan indikator utama pembangunan nasional.
+(2) Data Statistik sebagaimana dimaksud pada ayat (1)
 merupakan bagian dari Data yang dapat diakses dan
 dibagipakaikan dalam penyelenggaraan SDI.
 Bagian Kedelapan
@@ -1238,25 +1167,25 @@ Produsen Data Desa atau Kelurahan
 Pasal 46
 (1) Pemerintah Desa atau Kelurahan memiliki unit yang
 berperan sebagai Produsen Data Desa atau Kelurahan.
-(2t Produsen Data Desa atau Kelurahan sebagaimana
+(2) Produsen Data Desa atau Kelurahan sebagaimana
 dimaksud pada ayat (1) bertugas Data
 untuk DDN dan peningkatan
-ke sej ahteraan masyarakat.
+kesejahteraan masyarakat.
 (3) Pemenuhan DDN oleh Produsen Data Desa atau
-Kelurahan sebagai6611" dimaksud pada ayat
-(21
+Kelurahan sebagaimana dimaksud pada ayat
+(2)
 dilaksanakan secara berkelanjutan dan dapat
-dipertanggungiawabkan.
+dipertanggungjawabkan.
 (4) Pemerintah Pusat dan Pemerintah Daerah wajib
 melakukan pembinaan dan penguatan kapasitas terhadap
 Pemerintah Desa atau Kelurahan sebagai Produsen Data
 Desa atau Kelurahan.
-Brgian Kesembilan
-WaIi Data
+Bagian Kesembilan
+Wali Data
 Pasal 47
 (1) Dalam penyelenggaraan SDI ditetapkan struktur Wali
 Data secara berjenjang.
-(21 Struktur Wali Data ssfagaimana dimaksud pada ayat (1)
+(2) Struktur Wali Data sebagaimana dimaksud pada ayat (1)
 terdiri atas:
 a.
 Wali Data Nasional;
@@ -1267,12 +1196,9 @@ Wali Data Daerah;
 d.
 Wali Data Desa atau Kelurahan; dan
 e.
-WaIi Data Korporasi atau Pihak Lain.
+Wali Data Korporasi atau Pihak Lain.
 (3) wali. .
-.
-SK No 327337 A
 === HALAMAN 27 ===
-R=ETIJIIITIIIIE:I']ItrEIItr
 (3)
 Wali Data Nasional sebagaimana dimaksud pada ayat (2)
 huruf a dilaksanakan oleh Penyelenggara SDI.
@@ -1283,15 +1209,14 @@ ketentuan peraturan perundang-undangan.
 (5)
 Wali Data Sektoral sebagaimana dimaksud pada ayat (2)
 huruf b dilaksanakan oleh 1 (satu) unit kerja pada Instansi
-Pusat sesuai dengan bidang urusErn pemerintahan yang
+Pusat sesuai dengan bidang urusan pemerintahan yang
 menjadi kewenangannya.
 (6)
 Wali Data Daerah sebagaimana dimaksud pada ayat (2)
 huruf c dilaksanakan oleh 1 (satu) perangkat daerah yang
 ditetapkan oleh kepala daerah sesuai dengan ketentuan
 peraturan perundang-undangan.
-l7l WaIi Data Desa atau Kelurahan sebagaimana dimaksud
-I
+(7) Wali Data Desa atau Kelurahan sebagaimana dimaksud
 pada ayat (2) huruf d dilaksanakan oleh (satu) unsur
 Perangkat Desa atau Kelurahan yang ditetapkan oleh
 Kepala Desa atau Lurah.
@@ -1301,10 +1226,10 @@ pihak atau unit yang ditentukan dalam Korporasi atau
 Pihak Lain.
 Pasal 48
 (1)
-Wali Data sebagaimana dimaksud dalam Pasal 47 ayat (21
+Wali Data sebagaimana dimaksud dalam Pasal 47 ayat (2)
 melaksanakan fungsi koordinatif dalam
 SDI.
-(21 F"ungsi koordinatif sebagaimana dimaksud pada ayat (1)
+(2) Fungsi koordinatif sebagaimana dimaksud pada ayat (1)
 meliputi:
 a.
 integrasi Data melalui Interoperabilitas Data;
@@ -1320,7 +1245,6 @@ Penyelenggara, Pembina Data, Produsen Data, dan Wali Data
 sebagaimana dimaksud dalam Pasal 27 sampai dengan
 Pasal 48 diatur dalam Peraturan Pemerintah.
 BABVI...
-SK No 327338 A
 === HALAMAN 28 ===
 -28-BAB VI
 PENGGUNA DATA
@@ -1340,9 +1264,9 @@ h. Pemerintah Desa/ Kelurahan;
 i.
 Setiap Orang; dan
 j.
-Pihak L,ain yang diberi kewenangan berdasarkan
+Pihak Lain yang diberi kewenangan berdasarkan
 ketentuan peraturan perundang-undangan.
-l2l Penggunaan Data dalam pemanfaatan Data dilakukan
+(2) Penggunaan Data dalam pemanfaatan Data dilakukan
 berdasarkan:
 a.
 klasifikasi Data;
@@ -1360,26 +1284,23 @@ dan pelindungan Data sesuai dengan ketentuan peraturan
 Pasal 51
 Ketentuan lebih lanjut mengenai Pengguna Data sebagaimana
 dimaksud dalam Pasal 50 diatur dalam Peraturan Pemerintah.
-...
 BABVII
-SK No327339A
 === HALAMAN 29 ===
 PRESIDEN
-REPUBLIK INDONESIA
+REPUREPUBLIK INDONESIA
 -29-BAB VII
 STANDAR DATA, METADATA, KODE REFERENSI DAN/ATAU DATA INDUK,
 DAN SISTEM KATALOG DATA NASIONAL
-Bagan Kesatu
+Bagian Kesatu
 Standar Data dan Metadata
 Pasal 52
-(1) Setiap Produsen Data dan/ atau Wali Data dalam
+(1) Setiap Produsen Data dan/atau Wali Data dalam
 penyelenggaraan SDI wajib memenuhi Standar Data
 sesuai dengan klaster sebagaimana dimaksud dalam
 Pasal 23, klasifikasi sebagaimana dimaksud dalam
-'
 Pasal 24, dan jenis Data sebagaimana dimaksud dalam
 Pasal 25.
-l2l Standar Data sebagaimana dimaksud pada ayat (1)
+(2) Standar Data sebagaimana dimaksud pada ayat (1)
 meliputi:
 a.
 struktur Data;
@@ -1395,10 +1316,10 @@ parameter kualitas Data.
 kewenangan Produsen Data dalam menghasilkan dan
 mengelola Data sesuai dengan tugas dan fungsinya.
 Pasal 53
-(t) Setiap Produsen Data dan/ atau Wali Data dalam
+(1) Setiap Produsen Data dan/atau Wali Data dalam
 penyelenggaraan SDI wajib melengkapi Data dengan
 Metadata.
-(2t Metadata sebagaimana dimaksud pada ayat (1) memuat:
+(2) Metadata sebagaimana dimaksud pada ayat (1) memuat:
 a.
 sumber Data;
 b.
@@ -1420,17 +1341,15 @@ dimaksud dalam Pasal 25.
 dibaca oleh sistem elektronik.
 54...
 Pasal
-SK No327340A
 === HALAMAN 30 ===
-I-fl rf:If l'.ITf FI-Irf +JA
 -30-Pasal 54
 (1)
 Standar Data dan Metadata berlaku secara nasional dan
 mengikat Produsen Data untuk
 menjamin
 keterbandingan, interoperabilitas, dan keterpaduan Data.
-(21
-Penerapan Standar Data dan Metadata sslagaimana yang
+(2)
+Penerapan Standar Data dan Metadata sebagaimana yang
 dimaksud pada ayat (1) tidak dapat digunakan sebagai
 dasar untuk:
 a.
@@ -1443,36 +1362,34 @@ melakukan tunggal terhadap seluruh
 Data nasional tanpa dasar kewenangan yang sah.
 Pasal 55
 (1) Standar Data dan Metadata disusun secara terbuka,
-partisipatif, dan dapat dipertanggungiawabkan.
-(2t Standar Data dan Metadata sebagaimana
+partisipatif, dan dapat dipertanggungjawabkan.
+(2) Standar Data dan Metadata sebagaimana
 dimaksud pada ayat (1) melibatkan kementerian, lembaga,
 Pemerintah Daerah, Pemerintah Desa, dan Pihak Lain.
-(3) Hasil penJrusunan Standar Data dan Metadata
+(3) Hasil penyusunan Standar Data dan Metadata
 sebagaimana dimaksud pada ayat (1) ditetapkan oleh
 Penyelenggara setelah berkoordinasi dengan Menteri.
 Bagian Kedua
-Kode Referensi dan/ atau Data Induk
+Kode Referensi dan/atau Data Induk
 Pasal 56
 (1)
-Kode Referensi dan/ atau Data Induk digunakan sebagai
+Kode Referensi dan/atau Data Induk digunakan sebagai
 identitas unik setiap objek Data dalam
 SDI.
-(21 Kode Referensi dan/ atau Data Induk sebagaimana
+(2) Kode Referensi dan/atau Data Induk sebagaimana
 dimaksud pada ayat (1) digunakan untuk menjamin
 konsistensi dan keterhubungan antar Data.
 (3)
-Penggunaan Kode Referensi dan/ atau Data Induk bersifat
-wajib bagi seluruh Produsen Data dan/atau WaIi Data.
+Penggunaan Kode Referensi dan/atau Data Induk bersifat
+wajib bagi seluruh Produsen Data dan/atau Wali Data.
 Pasal 57
 (1) Penyusunan Kode Referensi dan/atau Data Induk
-mengikuti kaidah standar penJrusunan Kode Referensi
+mengikuti kaidah standar penyusunan Kode Referensi
 dan/atau Data Induk.
-(21
+(2)
 Standar penJrusunErn Kode Referensi dan/atau Data Induk
 ditetapkan oleh Penyelenggara.
 Bagian Ketiga. .
-.
-SK No327341A
 === HALAMAN 31 ===
 -31-Bagian Ketiga
 Sistem Katalog Data Nasional
@@ -1481,17 +1398,17 @@ Pasal 58
 Sistem Katalog Data Nasional disusun untuk menjamin
 keselarasan identitas wilayah, institusi, komoditas, dan
 objek Data lainnya.
-l2l Penyusunan Sistem Katalog Data Nasional sebagaimana
+(2) Penyusunan Sistem Katalog Data Nasional sebagaimana
 dimaksud pada ayat (l) dilakukan dengan:
 a. mengakui dan mengintegrasikan Kode Referensi
 dan/atau Data Induk yang telah ditetapkan dalam
 peraturan perundang-undangan;
 b.
 menghormati kewenangan instansi yang menetapkan
-Kode Referensi dan/ atau Data Induk; dan
+Kode Referensi dan/atau Data Induk; dan
 c.
-penetapan Kode Referensi dan/ atau Data Induk baru
-dilakukan apabila Kode Referensi dan/ atau Data
+penetapan Kode Referensi dan/atau Data Induk baru
+dilakukan apabila Kode Referensi dan/atau Data
 Induk belum tersedia dalam Sistem Katalog Data
 Nasional.
 (3)
@@ -1503,7 +1420,7 @@ INFRASTRUKTUR SATU DATA INDONESIA
 Pasal 59
 (1) Penyelenggaraan SDI didukung oleh Arsitektur SDI dan
 Infrastruktur SDI.
-l2l Arsitektur SDI dan Infrastruktur SDI
+(2) Arsitektur SDI dan Infrastruktur SDI
 sebagaimana
 dimaksud pada ayat (1) menjamin:
 a.
@@ -1512,7 +1429,7 @@ b.
 keterandalan;
 c.
 pengelolaan Data tetap berada pada Produsen Data
-dan/ atau Wali Data; dan
+dan/atau Wali Data; dan
 d.
 keterhubungan antar-Data melalui Interoperabilitas
 Data.
@@ -1520,52 +1437,49 @@ Data.
 dimaksud pada ayat (2) mampu menangani peningkatan
 volume Data, jumlah pengguna Data, keragaman Data,
 kecepatan pemrosesan, dan transaksi Data yang
-dimutalhirkan secara berkala.
+dimutakhirkan secara berkala.
 60...
 Pasal
-SK No327342A
 === HALAMAN 32 ===
 -32-Pasal 60
-(1) Setiap Produsen Data dan/ atau Wali Data dalam
+(1) Setiap Produsen Data dan/atau Wali Data dalam
 melaksanakan mekanisme Interoperabilitas Data
 bertanggung jawab atas kualitas, pengelolaan,
 penyimpanan, dan Keamanan Data.
-l2l Produsen Data dan/atau Wali Data wajib
+(2) Produsen Data dan/atau Wali Data wajib
 akses terhadap Data melalui mekanisme Interoperabilitas
 Data sesuai dengan standar dan protokol yang telah
 (3) bersama Instansi Pusat terkait sesuai
 dengan kewenangannya menetapkan standar dan protokol
 In Data sebagaimana dimaksud pada
-ayat (21 dengan tetap menjamin kerahasiaan dan
+ayat (2) dengan tetap menjamin kerahasiaan dan
 Keamanan Data.
 Pasal 61
 (1)
 Penyelenggaraan Arsitektur SDI dan Infrastruktur SDI
 wajib menjamin keamanan, keutuhan, ketersediaan, dan
 keaslian Data.
-(21 Penjaminan keamanan sebagaimana dimaksud pada
+(2) Penjaminan keamanan sebagaimana dimaksud pada
 ayat (1) dilaksanakan sesuai dengan Standar Keamanan
 Data dan ketentuan peraturan perundang-undangan.
 (3) Pembina Data, Wali Data, dan Produsen
 Data wajib:
 a. prinsip keamanan dan ketahanan sejak
-perancErngan;
+perancangan;
 b. melakukan audit keamanan dan audit kedaulatan
 Data secara berkala; dan
 c. insiden keamanan Data kepada
-dan lemboga yang melaksanakan tugas
+dan lembaga yang melaksanakan tugas
 pemerintahan di bidang keamanan siber dan sandi.
 BAB IX
-MANA.'EMEN RISIKO
+MANAJEMEN RISIKO
 Pasal 62
 (1) Pembina Data, Produsen Data, dan Wali
 Data manajemen risiko dalam
 mendukung penyelenggaraan SDI.
-(21 Manajemen risiko dalam mendukung penyelenggaraan
+(2) Manajemen risiko dalam mendukung penyelenggaraan
 SDI sebagaimana dimaksud pada ayat (1) dilakukan pada:
 a. Siklus . .
-.
-SK No327343A
 === HALAMAN 33 ===
 :TTTXTIId-ITI{fl
 -33-a.
@@ -1575,7 +1489,7 @@ Data; dan
 c.
 Sistem SDI.
 (3)
-Manajemen risiko sebagaimana dimaksud pada ayat (21
+Manajemen risiko sebagaimana dimaksud pada ayat (2)
 meliputi:
 a.
 identifikasi dan pemetaan risiko;
@@ -1587,29 +1501,29 @@ pemantauan dan evaluasi risiko secara berkala; dan
 e.
 penanganan insiden dan pemulihan.
 (4)
-Risiko sebagaimana dimaksud pada ayat (21 paling sedikit
+Risiko sebagaimana dimaksud pada ayat (2) paling sedikit
 meliputi:
 a.
 risiko Keamanan Data;
 b.
 risiko ketidakakuratan dan ketidakonsistenan Data;
 c.
-risiko ganggu€Ln ketersediaan dan akses;
+risiko gangguan ketersediaan dan akses;
 d.
 risiko kegagalan interoperabilitas;
 e.
 risiko penyalahgunaan Data;
 f. risiko pemanfaatan teknologi digital, Kecerdasan
-Artifrsial, dan teknologi mutakhir; dan
+Artifisial, dan teknologi mutakhir; dan
 g.
 risiko kegagalan operasional layanan Sistem SDI.
 (5)
-Manajemen risiko sebagaimana dimaksud pada ayat (21
+Manajemen risiko sebagaimana dimaksud pada ayat (2)
 dilaksanakan melalui:
 a. penerapan prinsip keamanan dan ketahanan sejak
-perancErngan;
+perancangan;
 b.
-pengu.atan kapasitas kelembagaan dan sumber daya
+penguatan kapasitas kelembagaan dan sumber daya
 manusia;
 c.
 penggunaan dan pemutakhiran teknologi pengamanan
@@ -1621,17 +1535,16 @@ Produsen Data, dan Wali Data.
 Pasal 63
 (1)
 Penyelenggara, Pembina Data, Produsen Data, dan Wali
-Data dapat memanfaatkan teknologi digital, blockclnin,
+Data dapat memanfaatkan teknologi digital, blockchain,
 Kecerdasan Artifisial, dan teknologi mutakhir lainnya
 dalam penyelenggaraan SDI.
-l2l Pemanfaatan teknologi sebagaimana dimaksud pada
+(2) Pemanfaatan teknologi sebagaimana dimaksud pada
 ayat (1) dalam mendukung SDI
 dilakukan dengan memerhatikan:
 a. keutuhan, keaslian, dan ketertelusuran Data;
 b, interoperabilitas dengan sistem Data lainnya dalam
 kerangka SDI;
 c. Keamanan
-SK No3273444
 === HALAMAN 34 ===
 Tl=I{rIJIf ilrTlf.Yd,rf
 =E{A
@@ -1649,15 +1562,15 @@ Data wajib memenuhi ketentuan peraturan perundang-undangan.
 (4)
 Dalam hal pemanfaatan teknologi sebagaimana dimaksud
 pada ayat (1), Penyelenggara, Pembina Data, Produsen
-Data, dan WaIi Data wajib menerapkan keamanan sejak
-peranc€rngan dan secara bawaan.
+Data, dan Wali Data wajib menerapkan keamanan sejak
+perancangan dan secara bawaan.
 (s) bersama lembaga yang melaksanakan
 tugas pemerintahan di bidang keamanan siber dan sandi
 wajib melakukan penilaian risiko, Uji Konsekuensi, dan
 pengujian keamanan sebelum menerapkan teknologi
 dalam pengelolaan Data.
 (6)
-Penyelenggara pengembErngan
+Penyelenggara pengembangan
 infrastruktur teknologi digitd, blockchain, dan Kecerdasan
 Artifisial sebagaimana dimaksud pada ayat (3) sebagai
 bagian dari manajemen risiko.
@@ -1671,25 +1584,23 @@ b.
 keterlacakan proses dan hasil pengolahan Data; dan
 c.
 pengawasan manusia.
-(21 Dalam hal keputusan, rekomendasi, atau analisis atas
+(2) Dalam hal keputusan, rekomendasi, atau analisis atas
 Data yang dihasilkan oleh Kecerdasan Artifisial yang
 digunakan sebagai dasar perumusan kebijakan wajib
-diverifikasi dan dipertanggungiawabkan oleh
+diverifikasi dan dipertanggungjawabkan oleh
 Penyelenggara, Pembina Data, Produsen Data, dan Wali
 Data.
 (3) Pelatihan, pengujian, dan pengembangan model
 Kecerdasan Artifisial yang menggunakan DDN yang
-diklasifrkasikan terbatas atau tertutup hanya dapat
+diklasifikasikan terbatas atau tertutup hanya dapat
 dilakukan sesuai dengan Standar Keamanan Data dan
 ketentuan peraturan perundang-undangan.
 65...
 Pasal
-SK No327345A
 === HALAMAN 35 ===
-EEtrEtr[ITtrEbTtrSA
 -35-Pasal 65
 Ketentuan lebih lanjut mengenai manajemen risiko SDI
-sslagairn4n4 dimaksud dalam Pasal 62 sampai dengan
+sebagaimana dimaksud dalam Pasal 62 sampai dengan
 Pasal 64 diatur dalam Peraturan Pemerintah.
 BAB X
 INTEROPERABILITAS DATA
@@ -1697,8 +1608,8 @@ Pasal 66
 (l) Integrasi Data dalam SDI dilaksanalan melalui
 Interoperabilitas Data yang terintegrasi dengan sistem
 Pemerintahan Berbasis Digital secara waktu nyata.
-(2t Data sslagaiman4 dimaksud pada
-ayat (1) dilaksanakan secara arnan, terstandar, terkendali,
+(2) Data sslagaiman4 dimaksud pada
+ayat (1) dilaksanakan secara aman, terstandar, terkendali,
 memiliki kesamaan makna, identitas, dan rujukan yang
 sarna dan mutakhir sesuai dengan kewenangan
 sepanjang tidak menghambat kewajiban
@@ -1721,27 +1632,24 @@ Nasional.
 Pasal 67
 (1)
 Mekanisme Interoperabilitas Data sebagaimana dimaksud
-dalam Pasd 66 dilaksanakan berdasarkan:
+dalam Pasal 66 dilaksanakan berdasarkan:
 a.
-kesetaraan antarinstan si;
+kesetaraan antarinstansi;
 b.
 koordinasi;
 c.
 Data tetap berada pada Produsen Data;
-d. standar dan protokol pertukaran Data sebasaimana
+d. standar dan protokol pertukaran Data sebagaimana
 dimaksud dalam Pasal 66 ayat (41;
 e.
 pencegahan duplikasi Data;
 f. penerapan Standar Data, Metadata, dan Kode
-Referensi dan/ atau Data Induk; dan
+Referensi dan/atau Data Induk; dan
 g.
-keterhubungan sistem antarinstsnsi.
+keterhubungan sistem antarinstansi.
 (2) Mekanisme . .
-.
-SK No327346A
 === HALAMAN 36 ===
-FtrElttrEtrINiltrIltrtrN
-(21 Mekanisme Interoperabilitas Data sebagaimana dimaksud
+(2) Mekanisme Interoperabilitas Data sebagaimana dimaksud
 pada ayat (1) dilakukan tanpa memindahkan:
 a
 b. penguasaan Data;
@@ -1753,8 +1661,8 @@ keandalan, keamanan, dan kualitas Data yang dihasilkan.
 Pasal 68
 (1)
 Penyelenggaraan SDI tidak mengakibatkan pemusatan
-Iisik basis Data.
-l2l Setiap instansi Pemerintah Pusat, Pemerintah Daerah,
+fisik basis Data.
+(2) Setiap instansi Pemerintah Pusat, Pemerintah Daerah,
 dan Pemerintah Desa tetap mengelola Data sesuai
 dengan kewenangan masing-masing berdasarkan
 perannya sebagai Wali Data atau Produsen Data.
@@ -1767,7 +1675,7 @@ Pasal 69
 (1) Sistem Interoperabilitas Data digunakan sebagai
 kerangka sistem integrasi bagi-pakai dan pertukaran
 Data antarinstansi.
-(21
+(2)
 Sistem Interoperabilitas Data sebagaimana dimaksud
 pada ayat (1) menjadi acuan bagi pengembangan dan
 penyelarasan sistem dan Data terintegrasi meliputi:
@@ -1778,12 +1686,11 @@ Sistem Interoperabilitas Data sebagaimana dimaksud
 pada ayat (1) dilaksanakan untuk menjamin
 keterhubungan, konsistensi, dan sinkronisasi Data
 antarinstansi.
-Pasal 7O
+Pasal 70
 (1) Integrasi Data dilakukan melalui Sistem SDI.
-(21 Sistem SDI sebagaimana dimaksud pada ayat (1)
+(2) Sistem SDI sebagaimana dimaksud pada ayat (1)
 menjamin keterhubungan dan keterpaduan antardata.
 (3) Penyelenggaraan
-SK No327347A
 === HALAMAN 37 ===
 (3) Sistem SDI dilaksanakan dengan
 keamanan Data, Pelindungan Data
@@ -1793,9 +1700,9 @@ Pasal 71
 (1)
 Standar dan protokol Data digunakan
 dalam bagi-pakai Data antarinstansi.
-(21
+(2)
 Standar dan protokol Interoperabilitas Data sebagaimana
-dima}sud pada ayat (1) memuat:
+dimaksud pada ayat (1) memuat:
 a. mekanisme bagi-pakai Data;
 b. format bagi-pakai Data;
 c.
@@ -1804,10 +1711,10 @@ d. pencatatan bagi-pakai Data; dan
 e. autentikasi dan otorisasi Interoperabilitas Data.
 (3) Instansi Pemerintah wajib standar
 Interoperabilitas Data dalam penyelenggaraan SDI.
-Pasal72
+Pasal 72
 (1) Sistem Interoperabilitas Data digunakan untuk
 mendukung bagi-pakai Data antarinstansi.
-(2t Sistem Interoperabilitas Data sebagaimana dimaksud
+(2) Sistem Interoperabilitas Data sebagaimana dimaksud
 pada ayat (1) meliputi:
 a.
 Sistem Katalog Data Nasional;
@@ -1819,14 +1726,14 @@ d.
 mekanisme akses Data.
 (3) Sistem Interoperabilitas Data bersifat koordinatif dan
 fasilitatif.
-(41 Infrastruktur In Data tidak dapat
+(4) Infrastruktur In Data tidak dapat
 digunakan untuk mengakses, mengambil alih, atau
 mengendalikan Data yang menjadi kewenangan instansi
 lain.
 Pasal 73
 (1) Integrasi Data nasional didukung oleh Sistem Katalog
 Data Nasional.
-(2t Sistem Katalog Data Nasional sebagaimana dimaksud
+(2) Sistem Katalog Data Nasional sebagaimana dimaksud
 pada ayat (1) memuat informasi paling sedikit mengenai:
 a.
 Standar Data;
@@ -1836,17 +1743,15 @@ Produsen Data;
 d.
 Metadata; dan
 e.
-Kode Referensi dan/ atau Data Induk.
+Kode Referensi dan/atau Data Induk.
 (3) Sistem. .
-.
-SK No327348A
 === HALAMAN 38 ===
 PRESIDEN
-REPUBLIK INDONES1A
+REPUREPUBLIK INDONESIA
 (3)
 Sistem Katalog Data Nasional berfungsi sebagai rujukan
 utama untuk menemukan dan mengakses Data tanpa
-memindahkan Data dari Produsen Data dan/ atau Wali
+memindahkan Data dari Produsen Data dan/atau Wali
 Data.
 (4)
 Wali Data wajib memutakhirkan Data dan informasi dalam
@@ -1856,7 +1761,7 @@ Pasal 74
 (1) Permasalahan Interoperabilitas Data, perbedaan
 interpretasi Data, atau kegagalan interkoneksi
 diselesaikan oleh Penyelenggara.
-(21 Tata cElra penyelesaian permasalahan sebagaimana
+(2) Tata cara penyelesaian permasalahan sebagaimana
 dimaksud pada ayat (1) diatur oleh Penyelenggara dan
 mengikat secara administratif.
 Pasal 75
@@ -1865,25 +1770,24 @@ sebagaimana dimaksud dalam Pasal 66 sampai dengan
 Pasal 74 diatur dalam Peraturan Pemerintah.
 BAB XI
 PENGGUNAAN DATA DAN PENGENDALIAN AKSES DATA
-Bagran Kesatu
+Bagian Kesatu
 Umum
 Pasal 76
 (1)
 Akses Data dalam SDI dilaksanakan sesuai tata kelola
 Data dan Standar Keamanan Data dalam Undang-Undang
 ini.
-(21 Akses Data sebagaimana dimaksud pada ayat (l) tidak
+(2) Akses Data sebagaimana dimaksud pada ayat (l) tidak
 mengalihkan kewenangan pengelolaan Data dari Produsen
-Data dan/ atau Wali Data.
-Pasal77
+Data dan/atau Wali Data.
+Pasal 77
 Setiap Data dapat diakses sesuai dengan klasifikasi Data
 sebagaimana dimaksud dalam Pasal 24 dar: dievaluasi secara
 berkala untuk menyesuaikan dengan perubahan kebutuhan
 dan tingkat risiko.
-BagranKedua...
-SK No327349A
+BagianKedua...
 === HALAMAN 39 ===
--39-Bagran Kedua
+-39-Bagian Kedua
 Akses Data
 Pasal 78
 (1) Akses Data dilakukan berdasarkan kewenangan dan
@@ -1918,11 +1822,9 @@ Pasal 81
 sebagaimana dimaksud dalam Pasal 78 ayat (a) dikenai
 biaya.
 (2) Penggunaan . .
-.
-SK No327350A
 === HALAMAN 40 ===
 {T3
-(21 Penggunaan akses Data terbatas oleh Pihak Lain di luar
+(2) Penggunaan akses Data terbatas oleh Pihak Lain di luar
 Instansi Pemerintah sebagaimana dimaksud dalam
 Pasal 78 ayat (4) dikenai biaya.
 (3)
@@ -1931,7 +1833,7 @@ ayat (1) dan ayat (2) yang menghasilkan nilai ekonomi
 dicatat dan dimasukLrn sslagai Penerimaan Negara
 Bukan Pajak.
 (4) Ketentuan lebih lanjut mengenai biaya sebagaimana
-dimaksud pada ayat (1) dan ayat (21 diatur dalam
+dimaksud pada ayat (1) dan ayat (2) diatur dalam
 Peraturan Pemerintah.
 Bagian Keempat
 Bagi-pakai Data Antarinstansi
@@ -1939,14 +1841,14 @@ Pasal 82
 Bagi-pakai Data
 (1) antarinstansi
 dilaksanakan melalui Interoperabilitas Data.
-(2t Bagi-pakai Data sebagaimana dimal<sud pada ayat (1)
+(2) Bagi-pakai Data sebagaimana dimaksud pada ayat (1)
 dilaksanakan secara waktu nyata, aman, terkendali,
 mutakhir, dan sesuai klasifikasi Data.
 Pasal 83
 (1) Bagi-pakai Data tidak mengubah dan
 kewenangan pengelolaan Data oleh instansi Produsen
 Data dan/atau Wali Data.
-(21 Instansi Produsen Data dan/atau Wali Data bersama
+(2) Instansi Produsen Data dan/atau Wali Data bersama
 Penyelenggara berhak menetapkan tingkat akses dan
 ketentuan pemanfaatan Data sesuai dengan ketentuan
 peraturan perundang-undangan.
@@ -1974,16 +1876,13 @@ pejabat yang bertanggung jawab;
 g.
 dendaadministratif;
 h. rekomendasi . .
-.
-SK No 327351A
 === HALAMAN 41 ===
-Rl-{Irf:TTIXTIIITTTII +fl n
--4t-h. rekomendasi pengurErngan, penundaan, atau
+-4t-h. rekomendasi pengurangan, penundaan, atau
 pemblokiran mandiri pada Daftar Isian Pelaksanaan
 Anggaran kepada menteri yang menyelenggarakan
 urusan pemerintahan di bidang keuangan; dan
 i.
-pencabutan izin, persetqjuan, atau kerja sama sesuai
+pencabutan izin, persetujuan, atau kerja sama sesuai
 dengan ketentuan peraturan perundang-undangan.
 (5)
 Pengenaan sanksi administratif sebagaimana dimaksud
@@ -1994,14 +1893,14 @@ b.
 tingkat kerugian terhadap kepentingan nasional atau
 Publik.
 (6) Pengenaan sanksi administratif tidak menghapus
-pertanggungiawaban perdata atau pidana sesuai dengan
+pertanggungjawaban perdata atau pidana sesuai dengan
 ketentuan peraturan perundang-undangan.
 Pasal 84
 (1)
 Bagi-pakai Data dilaksanakan dengan memperhatikan
 Keamanan Data, Pelindungan Data Pribadi, keandalan
 sistem, dan akuntabilitas.
-(21 Bagi-pakai Data dilakukan dengan menerapkan layanan
+(2) Bagi-pakai Data dilakukan dengan menerapkan layanan
 kepercayaan yang dilaksanakan sesuai dengan Standar
 Keamanan Data.
 (3) bagi-pakai Data dapat diaudit untuk
@@ -2015,7 +1914,7 @@ Akses dan transfer Data ke luar yurisdiksi hukum Negara
 Kesatuan Republik Indonesia hanya dapat dilakukan
 dengan tetap menjamin Kedaulatan Data Nasional,
 Keamanan Data, dan kepentingan nasional.
-(21 Akses dan transfer Data ke luar yurisdiksi hukum Negara
+(2) Akses dan transfer Data ke luar yurisdiksi hukum Negara
 Kesatuan Republik Indonesia sebagaimana dimaksud
 pada ayat (1) wajib:
 a.
@@ -2024,7 +1923,6 @@ b. menjaga kedaulatan, pertahanan, dan keamanan
 nasional; dan
 c.
 mendapat . . .
-SK No327352A
 === HALAMAN 42 ===
 _42_
 c.
@@ -2038,17 +1936,17 @@ sesuai dengan ketentuan peraturan perundang-undangan
 mengenai Pelindungan Data Pribadi.
 (4)
 Akses dan transfer Data ke luar yurisdiksi hukum Negara
-Kesatuan Republik Indonesia s6lagaimans dimaksud
+Kesatuan Republik Indonesia sebagaimana dimaksud
 pada ayat (1) dilarang dilakukan untuk menghindari
 kewajiban hukum atau untuk kepentingan yang
 bertentangan dengan ketentuan peraturan
 undangan.
-Bagran Keenam
+Bagian Keenam
 Pengendalian Akses Data
 Pasal 86
-(1) alses Data dilakukan oleh Wali Data sesuai
+(1) akses Data dilakukan oleh Wali Data sesuai
 dengan kewenangannya.
-(21 Pengendalian sebagaimana dimalsud pada ayat (1)
+(2) Pengendalian sebagaimana dimaksud pada ayat (1)
 dilaksanakan sesuai dengan standar dan mekanisme
 pengendalian akses Data.
 (3) Standar dan mekanisme pengendalian akses Data
@@ -2059,14 +1957,11 @@ Pasal 87
 Ketentuan lebih lanjut mengenai akses Data, penggunaan Data,
 bagi-pakai Data antarinstansi, akses dan transfer Data ke luar
 yurisdiksi hukum Negara Kesatuan Republik Indonesia, serta
-pengendalian alses Data sebagaimana dimaksud dalam
+pengendalian akses Data sebagaimana dimaksud dalam
 Pasal 76 sampai dengan Pasal 86 diatur dalam Peraturan
 Pemerintah.
-...
 BABxII
-SK No 327353 A
 === HALAMAN 43 ===
-TINIiT.TIf$r:l
 =IJrr:rf
 _43_
 BAB XII
@@ -2077,7 +1972,7 @@ Pasal 88
 (1) Pelindungan Data dalam SDI
 dilaksanalan sesuai dengan Standar Keamanan Data dan
 ketentuan peraturan perundang-undangan.
-l2l Pelindungan Data sebagaimana dimaksud pada ayat (1)
+(2) Pelindungan Data sebagaimana dimaksud pada ayat (1)
 menjadi pedoman dalam setiap tahapan pengumpulan,
 pengolahan, penyimpanan, pemanfaatan,
 dan
@@ -2085,19 +1980,19 @@ pemusnahan Data.
 Pasal 89
 Setiap pemrosesan Data Pribadi dalam SDI
 dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan tentang Pelindungan Data Pribadi.
-Pasal 9O
+Pasal 90
 (1) Setiap pengumpulan, pengolahan, penyimpanan,
 pemanfaatan, dan pemusnahan Data sebagaimana
 dimaksud dalam Pasal 88 ayat (2) wajib dilakukan secara
 sah, transparan, dan bertanggung jawab oleh Produsen
 Data, Wali Data, Pembina Data, dan Penyelenggara.
-l2l Data sebagaimana dimaksud pada ayat (1) hanya dapat
+(2) Data sebagaimana dimaksud pada ayat (1) hanya dapat
 digunakan sesuai dengan tujuan yang sah dan telah
-kepada Wali Data dan/ atau Produsen
+kepada Wali Data dan/atau Produsen
 Data, kecuali ditentukan lain oleh Undang-Undang.
 (3) Penggunaan Data untuk tqluan lain sebagaimana
 dimaksud pada ayat (2) dilarang, kecuali:
-a. mendapat persetqjuan dari Wdi Data dan/atau
+a. mendapat persetujuan dari Wali Data dan/atau
 Produsen Data;
 b.
 untuk kepentingan penegakan hukum; dan/atau
@@ -2112,17 +2007,15 @@ Konsekuensi.
 Mekanisme Uji Konsekuensi sebagaimana dimaksud pada
 ayat (4) ditetapkan oleh Penyelenggara.
 BagianKedua...
-SK No327354A
 === HALAMAN 44 ===
-E1=i:IIITIilrI$'trN=trLA
--44-Bag'an Kedua
+-44-Bagian Kedua
 Keamanan Data
 Pasal 91
 (1)
-Setiap Produsen Data, WaIi Data, Pembina Data, dan
+Setiap Produsen Data, Wali Data, Pembina Data, dan
 Penyelenggara wajib menjamin Keamanan Data yang
 dikelolanya sesuai Standar Keamanan Data.
-(21 Produsen Data, Wali Data, Pembina Data, dan
+(2) Produsen Data, Wali Data, Pembina Data, dan
 Penyelenggara wajib menerapkan prinsip keamanan sejak
 perancangan dan secara bawaan.
 (3)
@@ -2139,7 +2032,7 @@ manajemen risiko Keamanan Data;
 c. kerahasiaan, keutuhan, keaslian,
 , dan ketersediaan Data;
 d.
-infrastruktur kriptografr;
+infrastruktur kriptografi;
 e.
 sistem manajemen sertifikat digital;
 f.
@@ -2156,7 +2049,7 @@ dalam Standar
 Keamanan Data.
 (6) Infrastruktur kriptografi sebagaimana dimaksud pada
 ayat (4) huruf d merupakan keseluruhan kerangka tata
-kelola, keb[jakan, standar, prosedur, sumber daya
+kelola, kebijakan, standar, prosedur, sumber daya
 manusia, perangkat keras, perangkat lunak, sistem,
 Iayanan, dan mekanisme operasional yang digunahan
 untuk menyelenggarakan fungsi kriptografi termasuk
@@ -2164,10 +2057,8 @@ sebagai akar kepercayaan tertinggi
 sertifikat digital.
 (7)
 Akar
-SK No327355A
 === HALAMAN 45 ===
-iI=iZTFNITilITTIr..]I=FIA
-(71 Akar kepercayaan tertinggi sertifikat digital sebagaimana
+(7) Akar kepercayaan tertinggi sertifikat digital sebagaimana
 dimaksud pada ayat (6) berfungsi untuk menjamin
 Kedaulatan Data Nasional dan Keamanan Data yang
 dilaksanakan oleh lembaga yang melaksanakan tugas
@@ -2177,24 +2068,24 @@ kriptograli.
 (8) Sistem manajemen sertifikat digital sebagaimana
 dimaksud pada ayat (4) huruf e merupakan sistem yang
 digunakan untuk mengelola siklus hidup sertifikat digital.
-(9) sertilikat digital
+(9) sertifikat digital
 Sistem sebagaimana
 dimaksud pada ayat (8) paling sedikit meliputi
 permintaan, atau pencatatan, distribusi,
 inventarisasi, pemantauan masa berlaku, pembaruan,
 validasi status, pembekuan, pencabutan, pengarsipan,
 audit, dan pelaporan sertifikat digitd.
-(10) Sertifikat digital sebagaimana dimaksud pada ayat (71
+(10) Sertifikat digital sebagaimana dimaksud pada ayat (7)
 merupakan kredensial digital terpercaya yang digunakan
 untuk mengidentifikasi dan mengautentikasi suatu
 entitas, sistem, perangkat, atau layanan, serta untuk
 memberikan jaminan atas asal-usul, keutuhan, keaslian,
 atau atribut tepercaya dari dokumen digital, Data, atau
 interaksi digital.
-(11) Sertilikat digital sebagaimana dimaksud pada ayat (71
+(11) Sertilikat digital sebagaimana dimaksud pada ayat (7)
 diterbitkan oleh lembaga yang melaksanakan tugas
 pemerintahan di bidang keamanan siber dan sandi
-dan/ atau badan hukum yang tersertifikasi.
+dan/atau badan hukum yang tersertifikasi.
 (12) Ketentuan lebih lanjut mengenai Keamanan Data
 sebagaimana dimaksud pada ayat (1) sampai dengan
 ayat (9) sesuai dengan Standar Keamanan Data dengan
@@ -2209,24 +2100,21 @@ kualitas, keamanan, dan kerahasiaan Data yang
 sesuat dengan ketentuan Peraturan
 perundang-undangan.
 (2) Tanggung. .
-.
-SK No327356A
 === HALAMAN 46 ===
-ii{ =EIrIiIlUIITlIIilTf:FI
-(21 Tanggung jawab sebagaimana dimaksud pada ayat (1)
-tidak dapat dialihkan kepada Pihak l,ain tanpa dasar
+(2) Tanggung jawab sebagaimana dimaksud pada ayat (1)
+tidak dapat dialihkan kepada Pihak Lain tanpa dasar
 hukum yang sah.
 (3)
-Dalam hal pengelolaan Data dilakukan secElra bersama
+Dalam hal pengelolaan Data dilakukan secara bersama
 oleh lebih dari satu Wali Data, tanggung jawab
 sebagaimana dimaksud pada ayat (1) ditentukan
-berdasarkan pemb" g,an kewenangan masmg-masmg.
+berdasarkan pemb" g,an kewenangan masing-masing.
 Pasal 93
 (1)
 Penyelenggara, Pembina Data, Produsen Data, Wali Data,
 dan Pengguna Data wajib melakukan audit Keamanan
 Data dan audit kedaulatan Data secara berkala.
-l2l Hasil audit Keamanan Data dan audit kedaulatan Data
+(2) Hasil audit Keamanan Data dan audit kedaulatan Data
 sebagaimana dimaksud pada ayat (1) dilaporkan kepada
 Penyelenggara dan lembaga yang melaksanakan tugas
 pemerintahan di bidang keamanan siber dan sandi.
@@ -2252,7 +2140,6 @@ Ketentuan lebih lanjut mengenai Keamanan Data dan
 Data sebagaimana dimaksud dalam Pasal 88
 sampai dengan Pasal 93 diatur dalam Peraturan Pemerintsh.
 BABXIII . ..
-SK No 327357A
 === HALAMAN 47 ===
 -47-BAB XIII
 PENDANAAN DAN PEMBERIAN INSENTIF
@@ -2287,29 +2174,26 @@ kebutuhan lain yang terkait dengan penyelenggaraan SDI.
 Pasal 97
 (1)
 Penyelenggaraan SDI dilakukan secara terintegrasi dalam
-dokumen perencanaEln dan penganggaran Penyelenggara,
+dokumen perencanaan dan penganggaran Penyelenggara,
 Pemerintah Pusat, Pemerintah Daerah, dan/atau
 Pemerintah Desa.
-(21 Penganggaran sebagaimana dimaksud pada ayat (1)
+(2) Penganggaran sebagaimana dimaksud pada ayat (1)
 dialokasikan dan dapat bersumber dari pendanaan
 SDI sebagaimana dimaksud dalam
 Pasal 95.
-gagian
+Bagian
 Kedua
 Pemberian Insentif
 Pasal 98
-(U Pemerintah dapat memberikan insentif bagi pihak yang
+(1) Pemerintah dapat memberikan insentif bagi pihak yang
 SDI dan menunjukkan kinerja baik
 dalam melaksanakan penyelenggaraan SDI.
-...
 (2) Insentif
-SK No 327358 A
 === HALAMAN 48 ===
-a:irf rf:n[JlIIIEE[f I{{7I
-(21 Insentif sebagaimana dimaksud pada ayat (1) dapat
+(2) Insentif sebagaimana dimaksud pada ayat (1) dapat
 berupa:
 a.
-insentif fiskal; dan/ atau
+insentif fiskal; dan/atau
 b.
 bentuk insentif lainnya.
 (3) Ketentuan lebih lanjut mengenai tata cara pemberian
@@ -2317,28 +2201,28 @@ insentif sebagaimana dimaksud pada ayat (1) diatur dalam
 Peraturan Pemerintah.
 Pasal 99
 (1) dan
-Pengelolaan pertanggungiawaban
+Pengelolaan pertanggungjawaban
 penyelenggaraan SDI dilaksanakan sesuai dengan prinsip
 tata kelola pemerintahan yang baik dan ketentuan
 peraturan perundang-undangan.
-(21 Penggunaan anggaran untuk penyelenggaraan SDI diaudit
+(2) Penggunaan anggaran untuk penyelenggaraan SDI diaudit
 sesuai dengan ketentuan peraturan
 undangan.
-Pasal IOO
+Pasal 100
 Ketentuan lebih lanjut mengenai mekanisme pendanaan dan
 pemberian insentif dalam penyelenggaraan SDI sebagaimana
-dimaksud dalam Pasal95 sampai dengan Pasal 99 diatur dalam
+dimaksud dalam Pasal 95 sampai dengan Pasal 99 diatur dalam
 Peraturan Pemerintah.
 BAB XIV
 PEMBINAAN, PENGAWASAN, EVALUASI, DAN AKUNTABILITAS
-Bagran Kesatu
+Bagian Kesatu
 Pembinaan
 Pasal 101
 (1) Dalam melaksanakan ekosistem SDI dilakukan
 pembinaan.
-(21 Pembinaan sebagaimana dimaksud pada ayat (1)
+(2) Pembinaan sebagaimana dimaksud pada ayat (1)
 dilaksanakan oleh Penyelenggara bersama Pembina Data
-dan/ atau Instansi Pusat terkait sesuai kewenangElnnya.
+dan/atau Instansi Pusat terkait sesuai kewenangannya.
 (3) Pembinaan sebagaimana dimaksud pada ayat (1)
 dilakukan kepada seluruh Instansi Pemerintah dan
 nonpemerintah yang terlibat dalam penyelenggaraan SDI.
@@ -2346,8 +2230,6 @@ nonpemerintah yang terlibat dalam penyelenggaraan SDI.
 Pemerintah Desa atau Kelurahan dalam penyelenggaraan
 SDI sesuai dengan ketentuan peraturan perundang-undangan.
 (5) Pembinaan . .
-.
-SK No327359A
 === HALAMAN 49 ===
 (5) Pembinaan sebagaimana dimaksud pada ayat (1)
 bertujuan untuk kapasitas sumber daya
@@ -2363,9 +2245,9 @@ penguatan kapasitas sumber daya manusia;
 c.
 fasilitasi Interoperabilitas Data;
 d. pemenuhan kualitas Standar Data, Metadata, dan
-Kode Referensi dan/ atau Data Induk; dan
+Kode Referensi dan/atau Data Induk; dan
 dukungan teknis dan
-e. sErrana
+e. sarana
 SDI.
 Bagian Kedua
 Pengawasan
@@ -2376,7 +2258,7 @@ Pasal 102
 (1) Pengawasan terhadap penyelenggaraan SDI dilakukan
 untuk memastikan kepatuhan Penyelenggara terhadap
 ketentuan dalam Undang-Undang ini.
-(21 Dalam melaksanakan pengawasan sebagaimana
+(2) Dalam melaksanakan pengawasan sebagaimana
 dimaksud pada ayat (1), Menteri melakukan sosialisasi
 dan pembinaan kepada seluruh pemangku kepentingan
 SDI.
@@ -2387,7 +2269,7 @@ b. Wali Data sesuai dengan fungsi koordinasi; dan
 c. instansi yang memiliki kewenangan pengawasan
 sesuai dengan ketentuan peraturan
 undangan.
-(41 Produsen Data sebagaimana dimaksud pada ayat (3)
+(4) Produsen Data sebagaimana dimaksud pada ayat (3)
 huruf a wajib melakukan internal secara
 berkala dan terdokumentasi terhadap:
 a.
@@ -2398,8 +2280,6 @@ c. keakuratan dan kemutakhiran Data;
 d. kepatuhan terhadap Standar Data; dan
 e. penerapan Standar Keamanan Data.
 (5) Pemerintah . .
-.
-SK No327360A
 === HALAMAN 50 ===
 (5) Pemerintah Daerah melakukan pengawasan kepada
 Pemerintah Desa atau Kelurahan dalam penyelenggaraan
@@ -2412,7 +2292,7 @@ Pasal 103
 Untuk meningkatkan kinerja, akuntabilitas, transparansi,
 dan kredibilitas Penyelenggara, dilakukan pengawasan
 terhadap Penyelenggara.
-(21 Pengawasan sebagaimana dimaksud pada ayat (U
+(2) Pengawasan sebagaimana dimaksud pada ayat (1)
 dilakukan melalui:
 a. pengawasan dan evaluasi terhadap kinerja
 Penyelenggara;
@@ -2422,51 +2302,49 @@ c. penyusunan laporan pengawasan dan evaluasi
 terhadap kinerja Penyelenggara.
 (3) Hasil pengawasan sebagaimana dimaksud pada ayat (1)
 dilaporkan kepada Presiden dan Dewan Perwakilan Rakyat
-Republik Indonesia secara berkala dan/ atau sewaktu-waktu jika diperlukan.
-(41 Ketentuan lebih lanjut mengenai pengawasan
+Republik Indonesia secara berkala dan/atau sewaktu-waktu jika diperlukan.
+(4) Ketentuan lebih lanjut mengenai pengawasan
 sebagaimana dimaksud pada ayat (1) diatur dalam
 Peraturan Presiden.
 Bagian Ketiga
 Evaluasi
 Pasal 104
 (1) Menteri melakukan evaluasi terhadap
-(2t Evaluasi sebagaimana dimaksud pada ayat (1) paling
+(2) Evaluasi sebagaimana dimaksud pada ayat (1) paling
 sedikit meliputi:
 a. kepatuhan terhadap Standar Data, Metadata, dan
-Kode Referensi dan/ atau Data Induk; dan
+Kode Referensi dan/atau Data Induk; dan
 b. kepatuhan terhadap standar dan protokol pertukaran
 Data.
 (3)
 Penyelenggara melaksanakan evaluasi
 SDI sesuai dengan kewenangan masing-masing.
 Pasal 105. .
-.
-SK No 327361A
 === HALAMAN 51 ===
 -51-Pasal 105
 (1)
 Hasil pengawasan dan evaluasi wajib
 dan dilaporkan secara berkala.
-(21 Pelaksanaan pengawasEln sebagaimana dimaksud pada
+(2) Pelaksanaan pengawasan sebagaimana dimaksud pada
 Pasal 102 dan Pasal 103 dan evaluasi sebagaimana
 dimaksud dalam Pasal 104 dapat digunakan sebagai
 dasar:
 a.
 perbaikan tata kelola Data;
 b.
-pengambilan kebiiakan; dan
+pengambilan kebijakan; dan
 c.
 penegakan sanksi administratif.
 Bagian Keempat
 Akuntabilitas
-Pasal 1O6
+Pasal 106
 (1) Pembina Data, Produsen Data, dan Wali Data wajib
-menyampaikan laporan akuntablitas penyelenggaraan SDI
+menyampaikan laporan akuntabilitas penyelenggaraan SDI
 sesuai dengan kepada
 sebagai salah satu dasar melakukan pengawasan,
 dan evaluasi sebagaimana dimaksud dalam
 Pasal 102 sampai dengan Pasal 105.
-(21 Laporan akuntabilitas sebagaimana dimaksud pada
+(2) Laporan akuntabilitas sebagaimana dimaksud pada
 ayat (1) memuat:
 a. kegiatan produksi, pengelolaan, dan pemanfaatan
 Data;
@@ -2482,7 +2360,7 @@ Pasal 107
 (1) Masyarakat dapat berpartisipasi dalam
 SDI.
 Partisipasi masyarakat sebagaimana dimaksud pada
-(21
+(2)
 ayat (1) dapat dilakukan dalam bentuk:
 a.
 pemberian masukan dalam penerapan Tata Kelola SDI;
@@ -2492,20 +2370,18 @@ c. pelaporan atas dugaan Data,
 ketidakakuratan Data, atau pelanggaran terhadap
 ketentuan dalam Undang-Undang ini;
 d. pengawasan . .
-.
-SK No327362A
 === HALAMAN 52 ===
 TI{I[I-;ITiXTIfil-IrI-{lA
 _52_
 d.
 pengawasan partisipatif; dan
-e. konribusi Data secara sukarela sesuai
+e. kontribusi Data secara sukarela sesuai
 dengan ketentuan peraturan perundang-undangan.
 Pasal 108
 (1) Pemerintah Pusat dan Pemerintah Daerah wajib
 sarana dan prasarana untuk memfasilitasi
 partisipasi masyarakat dalam penyelenggaraan SDI.
-(21 Sarana dan prasarana sebagaimana dimaksud pada
+(2) Sarana dan prasarana sebagaimana dimaksud pada
 ayat (1) paling sedikit meliputi:
 a. portal informasi publik yang menyediakan akses
 terhadap Data terbuka dan Metadata;
@@ -2521,7 +2397,7 @@ a. individu atau kelompok masyarakat yang
 berkontribusi dalam penguatan SDI; dan
 b. Korporasi atau organisasi nonpemerintah yang
 mendukung program SDI.
-(21 Pemberian apresiasi sebagaimana dimaksud pada ayat (1)
+(2) Pemberian apresiasi sebagaimana dimaksud pada ayat (1)
 tidak boleh mengakibatkan:
 a. pengalihan pengelolaan Data dari
 Produsen Data;
@@ -2531,23 +2407,21 @@ c.
 diskriminasi terhadap pihak lain yang tidak menerima
 apresiasi.
 Pasal 110
-(1) Apresiasi sebagaimana dimaksud dalam Pasal 1O9
+(1) Apresiasi sebagaimana dimaksud dalam Pasal 109
 diberikan dalam bentuk:
 a. apresiasi fiskal sesuai dengan ketentuan peraturan
-perundang-undangan; dan/ atau
+perundang-undangan; dan/atau
 b.
 apresiasi nonfiskal.
-(21 Apresiasi nonliskal sebagaimana dimaksud pada ayat (1)
+(2) Apresiasi nonfiskal sebagaimana dimaksud pada ayat (1)
 huruf b dapat berupa:
 a.
 sertifikat penghargaan;
 b. kemudahan akses terhadap program pemerintah;
 c. peningkatan kapasitas dan pembinaan; dan/atau
 d. bentuk. .
-.
-SK No 327353 A
 === HALAMAN 53 ===
-REPUBLIK INDONESI,A
+REPUREPUBLIK INDONESIA
 -53-d. bentuk fasilitasi lainnya sesuai dengan ketentuan
 peraturan perundang-undangan.
 Pasal 111
@@ -2561,12 +2435,12 @@ c.
 akuntabel; dan
 d.
 nondiskriminatif.
-(21 Mekanisme sebagaimana dimaksud pada ayat (1) paling
+(2) Mekanisme sebagaimana dimaksud pada ayat (1) paling
 sedikit meliputi:
 a.
 penetapan kriteria penilaian;
 b.
-proses seleksi dan verifrkasi;
+proses seleksi dan verifikasi;
 c.
 penetapan penerima apresiasi dan insentif; dan
 d. penyampaian hasil secara terbuka kepada publik.
@@ -2575,9 +2449,9 @@ Ketentuan lebih lanjut mengenai tata cara partisipasi
 masyarakat dan tata cara pemberian apresiasi sebagaimana
 dimaksud dalam Pasal 107 sampai dengan Pasal 111 diatur
 dalam Peraturan Pemerintah.
-BAB )(VI
+BAB XVI
 PENYELESAIAN SENGKETA
-Bagran Kesatu
+Bagian Kesatu
 Prinsip Penyelesaian Sengketa
 Pasal 113
 (1) Penyelesaian sengketa dalam penyelenggaraan SDI
@@ -2593,12 +2467,10 @@ e.
 pelindungan hak atas Data; dan
 f.
 itikad baik.
-(21 Penyelesaian sengketa sebagaimana dimaksud pada
+(2) Penyelesaian sengketa sebagaimana dimaksud pada
 ayat (1) didahului dengan cara musyawarah untuk
-mufakat di antara Produsen Data dan Wdi Data.
+mufakat di antara Produsen Data dan Wali Data.
 (3) Penyelesaian . .
-.
-SK No327364A
 === HALAMAN 54 ===
 (3) Penyelesaian sengketa tidak boleh mengakibatkan
 pengalihan kewenangan atas Data dari pihak yang
@@ -2611,7 +2483,7 @@ a. sengketa terkait akses, penggunaan, dan pelindungan
 Data antarpenyelenggara Data; dan
 b. sengketa antara Penyelenggara, Pembina Data, Wali
 Data, dan Produsen Data dengan masyarakat.
-(21 Sengketa sebagaimana dimaksud pada ayat (1) meliputi:
+(2) Sengketa sebagaimana dimaksud pada ayat (1) meliputi:
 a.
 bagi-pakai Data;
 b.
@@ -2631,16 +2503,15 @@ diselesaikan melalui mekanisme:
 a. nonlitigasi; atau
 b.
 litigasi.
-(21 Dalam hal penyelesaian sengketa sebagaimana dimaksud
+(2) Dalam hal penyelesaian sengketa sebagaimana dimaksud
 pada ayat (1) diutamakan melalui mekanisme nonlitigasi.
 (3) Dalam hal penyelesaian sengketa sebagaimana dimaksud
 pada ayat (1) antar Instansi Pemerintah dilakukan melalui
 mekanisme nonlitigasi.
-(41 Ketentuan lebih lanjut mengenai tata cara
+(4) Ketentuan lebih lanjut mengenai tata cara
 sengketa sebagaimana dimaksud pada ayat (1) diatur
 dalam Peraturan Pemerintah.
 BagianKeempat...
-SK No327355A
 === HALAMAN 55 ===
 .55-Bagian Keempat
 Penyelesaian Sengketa Melalui Mekanisme Nonlitigasi
@@ -2648,7 +2519,7 @@ Pasal 116
 (1) Dalam hal sengketa tidak dapat diselesaikan melalui
 mekanisme administratif, para pihak dapat menempuh
 sengketa di luar pengadilan.
-l2l Penyelesaian sengketa sebagaimana dimaksud pada
+(2) Penyelesaian sengketa sebagaimana dimaksud pada
 ayat (1) dapat dilakukan melalui:
 a.
 mediasi;
@@ -2663,7 +2534,7 @@ Pasal 117
 (1) Penyelesaian sengketa melalui mediasi sebagaimana
 dimaksud dalam Pasal 116 ayat (2) huruf a dilakukan
 berdasarkan kesepakatan para pihak.
-(2t Hasil mediasi dituangkan dalam kesepakatan tertulis yang
+(2) Hasil mediasi dituangkan dalam kesepakatan tertulis yang
 mengikat para pihak.
 (3) Mediasi dilaksanakan sesuai dengan ketentuan peraturan
 perundang-undangan di bidang mediasi.
@@ -2672,7 +2543,7 @@ atau nonlitigasi paling lama 14 (empat belas) hari kerja
 sejak mediator ditunjuk dan dapat diperpanjang
 14 (empat belas) hari kerja berdasarkan kesepakatan para
 pihak.
-Bagran Kelima
+Bagian Kelima
 Sengketa Melalui Pengadilan
 Pasal 118
 (1) Dalam hal sengketa tidak dapat diselesaikan melalui
@@ -2683,8 +2554,6 @@ pihak memperoleh bukti telah menempuh mekanisme
 administratif atau nonlitigasi, kecuali ditentukan lain oleh
 peraturan perundang-undangan.
 (3) Pengajuan . .
-.
-SK No327356A
 === HALAMAN 56 ===
 (3) Pengajuan sengketa ke pengadilan dilakukan sesuai
 dengan kewenangan peradilan berdasarkan ketentuan
@@ -2697,11 +2566,11 @@ Pasal 119
 Sengketa yang berkaitan dengan keputusan atau tindakan
 administratif diselesaikan melalui peradilan tata usaha
 negara.
-(21 Sengketa yang berkaitan dengan perbuatan melawan
+(2) Sengketa yang berkaitan dengan perbuatan melawan
 hukum diselesaikan melalui peradilan umum.
 (3)
 Penentuan kewenangan peradilan sebagaimana dimaksud
-pada ayat (1) dan ayat (21 didasarkan pada ketentuan
+pada ayat (1) dan ayat (2) didasarkan pada ketentuan
 peraturan perundang-undangan mengenai kekuasaan
 kehakiman.
 Pasal 120
@@ -2718,19 +2587,16 @@ Pasal 122
 Sengketa melalui pengadilan menganut sistem peradilan
 sederhana, cepat, dan berbiaya ringan sebagaimana diatur
 dalam ketentuan peraturan perundang-undangan.
-Bagran Keenam . .
-.
-SK No327367A
+Bagian Keenam . .
 === HALAMAN 57 ===
-i-|-d{rf:If XI\rf.f.TIF+f A
 f
--57-Bqgian Keenam
+-57-Bagian Keenam
 Kekuatan Hukum dan Pelaksanaan Putusan
 Pasal 123
 (1) Setiap kesepakatan atau putusan dalam penyelesaian
 sengketa yang telah memperoleh kekuatan hukum tetap
 wajib dilaksanakan oleh para pihak.
-l2l Pelaksanaan sebagaimana dimaksud pada ayat (l) tetap
+(2) Pelaksanaan sebagaimana dimaksud pada ayat (l) tetap
 memperhatikan klasifikasi Data dan ketentuan peraturan
 perundang-undangan.
 Pasal 124
@@ -2740,7 +2606,7 @@ ketentuan dalam Undang-Undang ini.
 Pasal 125
 (1) Penyelesaian sengketa dilaksanakan melalui
 teknologi digital.
-(21 Pemanfaatan teknologi digital sebagaimana dimaksud
+(2) Pemanfaatan teknologi digital sebagaimana dimaksud
 pada ayat (1) digunakan untuk:
 a.
 pengajuan sengketa;
@@ -2755,7 +2621,7 @@ Data.
 (4) Interoperabilitas Data sebagaimana dimaksud pada
 ayat (3) dilaksanakan sesuai dengan Standar Data,
 Metadata, dan Kode Referensi dan/atau Data Induk yang
-ditetapkan dalam kebljakan SDI.
+ditetapkan dalam kebijakan SDI.
 (5) Pemanfaatan teknologi digital sebagaimana dimaksud
 pada ayat (1) wajib menjamin:
 a.
@@ -2769,10 +2635,7 @@ kerusakan Data sengketa sebagaimana dimaksud pada
 ayat (5) dikenai sanksi administratif hingga sanksi pidana
 sesuai dengan ketentuan Undang-Undang ini.
 Pasal 126. .
-.
-SK No327368A
 === HALAMAN 58 ===
-tJ =i:Itiil|.IrrNEr.rfi=Fr7]
 -58-Pasal 126
 Ketentuan lebih lanjut mengenai tata cara penyelesaian
 sengketa sebagaimana dimaksud dalam Pasal 113 sampai
@@ -2782,29 +2645,29 @@ SANKSI ADMINISTRATIF
 Pasal 127
 (1)
 Penyelenggara, Pembina Data, Produsen Data, Wali Data
-dan/ atau Pengguna Data yang melakukan pelanggaran
+dan/atau Pengguna Data yang melakukan pelanggaran
 terhadap ketentuan Pasal 12 ayat l2), Pasal 41 ayat (3),
 Pasal 41 ayat (4), Pasal 50 ayat (3), Pasal 52 ayat (1),
-Pasal 53 ayat (1), Pasal 60 ayat (2l,, Pasal 6l ayat (3),
+Pasal 53 ayat (1), Pasal 60 ayat (2l,, Pasal 61 ayat (3),
 Pasal 63 ayat (3), Pasal 63 ayat (4), Pasal 63 ayat (5),
-Pasal 64 ayat (21, Pasa1 7l ayat (3), Pasal 73 ayat (4),
-Pasal 80 ayat (2), Pasal 91 ayat (1), Pasal 91 ayat l2l,
-Pasal 93 ayat (1), Pasal 102 ayat (4), dan Pasal 1O6 ayat (1)
+Pasal 64 ayat (21, Pasal 71 ayat (3), Pasal 73 ayat (4),
+Pasal 80 ayat (2), Pasal 91 ayat (1), Pasal 91 ayat (2),
+Pasal 93 ayat (1), Pasal 102 ayat (4), dan Pasal 106 ayat (1)
 dikenai sanksi administratif.
-(21 Sanksi administratif sebagaimana dimaksud pada ayat (1)
+(2) Sanksi administratif sebagaimana dimaksud pada ayat (1)
 berupa:
 a.
 teguran tertulis;
 b.
-peringatan administratif; dan/ atau
+peringatan administratif; dan/atau
 c. pembatasan atau petnbekuan hak akses terhadap
 Sistem SDI.
 (3) Pengenaan sanksi administratif tidak
-pertanggungiawaban perdata atau pidana sesuai dengan
+pertanggungjawaban perdata atau pidana sesuai dengan
 ketentuan peraturan perundang-undangan.
-(41 Ketentuan lebih lanjut mengenai tata cara pengenaErn
+(4) Ketentuan lebih lanjut mengenai tata cara pengenaErn
 sanksi administratif sebagaimana dimaksud pada ayat ( 1),
-ayat l2l, dan ayat (3) diatur dalam Peraturan Pemerintah.
+ayat (2), dan ayat (3) diatur dalam Peraturan Pemerintah.
 BAB XVIII
 KETENTUAN PIDANA
 Pasal 128
@@ -2812,14 +2675,11 @@ Setiap Orang yang:
 a. mengubah, memalsukan, merusak, atau menghilangkan
 DDN tanpa kewenangan dengan atau tanpa bantuan
 teknologi;
-b. mendistribusikan dan/ atau menyebarluaskan DDN tanpa
+b. mendistribusikan dan/atau menyebarluaskan DDN tanpa
 izrn;
 c. DDN di luar tujuan yang telah ditentukan;
 d. melakukan . .
-.
-SK No327369A
 === HALAMAN 59 ===
-li]-{Irf:ITIilTIFI-III=Eil
 -59-d.
 melakukan pemrosesan DDN yang bertentangan dengan
 ketentuan peraturan perundang-undangan; atau
@@ -2839,7 +2699,7 @@ b. Data yang telah diubah, dipalsukan, atau
 dirusak sebagaimana dimaksud dalam huruf a,
 dipidana dengan pidana penjara paling lama 6 (enam) tahun
 atau pidana denda paling banyak kategori V.
-Pasal 13O
+Pasal 130
 Setiap Orang yang menyalahgunakan Data yang diperoleh
 melalui akses atau berbagi-pakai atau mendistribusikan Data
 tanpa hak kepada pihak lain dipidana dengan pidana penjara
@@ -2858,22 +2718,20 @@ huruf a ke luar yurisdiksi hukum Negara Kesatuan
 Republik Indonesia,
 dipidana dengan pidana penjara paling lama 7 (tujuh)
 tahun atau pidana denda paling banyak kategori V.
-(21 Dalam hal perbuatan sebagaimana dimaksud pada ayat (1)
+(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1)
 dilakukan dengan:
 a.
 sistem digital strategis;
 b. lintas negara
 atau Janngan
-intemasional; dan/ atau
+intemasional; dan/atau
 c.
 secara terorganisasi,
 pidana dapat ditambah 1/3 (satu pertiga) dari maksimum
 ancaman pidana sebagaimana dimaksud pada ayat (1).
 132...
 Pasal
-SK No327432A
 === HALAMAN 60 ===
-n
 -60-Pasal 132
 (1) Setiap Orang yang melakukan serangan, sabotase,
 manipulasi, penghancuran, menyebarluaskan tanpa hak,
@@ -2886,16 +2744,16 @@ Arsitektur SDI,
 dipidana dengan pidana penjara paling lama 15 (lima
 belas) tahun atau pidana denda paling banyak
 kategori MII.
-(2t Perbuatan Setiap Orang sebagaimana dimaksud pada
+(2) Perbuatan Setiap Orang sebagaimana dimaksud pada
 ayat (1) merupakan tindak pidana serius.
 Pasal 133
 (1) Ketentuan pidana sebagaimana dimaksud dalam
 Pasal 128, Pasal 129, Pasal 130, dan Pasal 131 dapat
-ditambah 1/3 (satu peftiga) dari maksimum ancaman
+ditambah 1/3 (satu pertiga) dari maksimum ancaman
 pidana jika ditakukan oleh pejabat negara atau aparatur
 penyelenggara pemerintahan dalam pelaksanaan
 jabatannya.
-(21 Selain pidana sebagaimana dimaksud pada ayat (1),
+(2) Selain pidana sebagaimana dimaksud pada ayat (1),
 pelaku dapat dikenai pidana tambahan berupa:
 a. pemberhentian dari jabatan;
 b. pencabutan hak untuk menduduki jabatan publik;
@@ -2910,7 +2768,7 @@ Korporasi; dan/atau
 b. pengurus Korporasi yang memberi perintah,
 melakukan perbuatan, atau memiliki kendali terhadap
 tindak pidana tersebut.
-l2l Pidana terhadap Korporasi sebagaimana dimaksud pada
+(2) Pidana terhadap Korporasi sebagaimana dimaksud pada
 ayat (1) huruf a berupa pidana denda paling sedikit
 kategori VII.
 (3)
@@ -2919,12 +2777,10 @@ Korporasi dapat dikenai pidana tambahan berupa:
 a.
 pembekuan kegiatan usaha;
 b.
-pencabutan izin usaha; dan/ atau
+pencabutan izin usaha; dan/atau
 c. perampasan keuntungan yang diperoleh dari tindak
 pidana.
 (4) Pidana. .
-.
-SK No327433A
 === HALAMAN 61 ===
 .)
 (4) Pidana terhadap pengurus Korporasi sebagaimana
@@ -2936,10 +2792,10 @@ KETENTUAN PERALIHAN
 Pasal 135
 Penyelenggara, Pembina Data, Wali Data, Produsen Data, dan
 Pengguna Data tidak dokumen nota
-kesepahaman, pedanjian kerja sama, dan/ atau dokumen surat
+kesepahaman, perjanjian kerja sama, dan/atau dokumen surat
 pernyataan dalam:
 a. pelaksanaan Siklus SDI sebagaimana dimaksud dalam
-Pasal 1O huruf b sampai dengan huruf g;
+Pasal 10 huruf b sampai dengan huruf g;
 b. Data sebagaimana dimaksud dalam
 Pasal 66 sampai dengan Pasal 74; dan
 c. penyelenggaraan Infrastruktur SDI sebagaimana dimaksud
@@ -2950,29 +2806,28 @@ Pasal 136
 Dokumen nota kesepahaman, perjanjian kerja sama, dan/atau
 dokumen surat pernyataan sebagaimana dimaksud dalam
 Pasal 135 yang telah disusun sebelum berlakunya Undang-Undang ini, tetap berlaku sampai dengan tersedianya Sistem
-SDI sebagaimana dimaksud dalam Pasal 69 ayat (21 huruf a.
+SDI sebagaimana dimaksud dalam Pasal 69 ayat (2) huruf a.
 Pasal 137
 (1)
 Penyelenggara sebagaimana dimaksud dalam Undang-Undang
 ini harus telah terbentuk paling lama I (satu) tahun terhitung
 sejak Undang-Undang ini diundangkan.
-(21 Sebelum Penyelenggara terbentuk, tugas dan fungsi
+(2) Sebelum Penyelenggara terbentuk, tugas dan fungsi
 koordinator SDI dilaksanakan oleh kementerian yang
 urusan pemerintahan di
 bidang
 perencanaan pembangunan nasional.
 138...
 Pasal
-SK No327434A
 === HALAMAN 62 ===
 PRESIDEN
-REPUBLIK INDONESI,A
+REPUREPUBLIK INDONESIA
 -62-Pasal 138
 (1)
 Sistem dan Infrastruktur SDI yang telah berjalan berdasarkan
 Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data
 Indonesia wajib disesuaikan dengan ketentuan Undang-Undang ini.
-l2l Selama masa penyesuaian sebagaimana dimaksud pada
+(2) Selama masa penyesuaian sebagaimana dimaksud pada
 ayat (1), penyelenggaraan SDI tetap dilaksanakan sesuai
 dengan ketentuan dalam Undang-Undang ini.
 (3) Produsen Data pada kementerian/lembaga dan perangkat
@@ -2988,7 +2843,7 @@ Pasal 140
 (1) Peraturan pelaksana dari Undang-Undang ini harus
 ditetapkan paling lama 1 (satu) tahun terhitung sejak
 Undang-Undang ini diundangkan.
-(21
+(2)
 Pemerintah Pusat dan Dewan Penrakilan Ralryat Republik
 Indonesia melalui alat kelengkapan yang menangani
 bidang legislasi wajib melakukan pemantauan dan
@@ -2996,50 +2851,49 @@ peninjauan terhadap pelaksanaan Undang-Undang ini.
 Pasal 141
 Undang-Undang ini mulai berlaku pada tanggal diundangkan.
 Agar
-SK No327435A
 === HALAMAN 63 ===
 -63
-Agar setiap
-orErng memerintahkan
-Undang-Undang 1n1 dengan
-dalam Lembaran Negara Republik Indonesia.
+Agar setiap orang mengetahuinya, memerintahkan pengundangan
+Undang-Undang ini dengan penempatannya dalam Lembaran Negara
+Republik Indonesia.
+
 Disahkan di Jakarta
 pada tanggal 3 November 2026
 PRESIDEN REPUBLIK INDONESIA,
 ttd.
 PRABOWO SUBIANTO
+
 Diundangkan di Jakarta
-pada tanigal S I.Io"imber ZOZO
+pada tanggal 3 November 2026
 MENTERI SEKRETARIS NEGARA
 REPUBLIK INDONESIA,
-ttd
+ttd.
 PRASETYO HADI
-LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR I83
+
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 183
+
 Salinan sesuai dengan aslinya
 KEMENTERIAN SEKRETARIAT NEGARA
 REPUBLIK INDONESIA
-Perundang-undangan dan
-trasi Hukum,
-Djaman
-SK No327436A
+Deputi Bidang Perundang-undangan dan Administrasi Hukum,
+Lydia Silvanna Djaman
 === HALAMAN 64 ===
-EI{{rf:IrItTIIiItIrf+{n
 PENJELASAN
 ATAS
-UNDANG-UNDANG REPUBLIK INDONESIA
+UNDANG-UNDANG REPUREPUBLIK INDONESIA
 NOMOR 28 TAHUN 2026
 TENTANG
 SATU DATA INDONESIA
 I.
 UMUM
-Dalam rangka mewujudkan tu.juan bemegara sebagaimana tercantum
+Dalam rangka mewujudkan tujuan bernegara sebagaimana tercantum
 dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia
 Tahun 1945, penyelenggaraan pembangunan nasional memerlukan
 dukungan tata kelola pemerintahan yang efektif, efisien, transparan, dan
 akuntabel. Salah satu prasyarat utama untuk mencapai hal tersebut adalah
 tersedianya Data yang akurat, mutakhir, terpadu, dapat
-dipertanggungiawabkan, serta dapat diakses dan dibagipakaikan
-antarinstan si sesuai dengan kewenangannya.
+dipertanggungjawabkan, serta dapat diakses dan dibagipakaikan
+antarinstansi sesuai dengan kewenangannya.
 Data telah menjadi sumber daya strategis nasional yang memiliki nilai
 ekonomi, sosial, dan politik serta berkaitan erat dengan kedaulatan negara.
 Oleh karena itu, pengelolaan Data tidak hanya berkaitan dengan aspek
@@ -3049,7 +2903,7 @@ perumusan kebijakan publik yang berbasis bukti.
 Penyelenggaraan tata kelola Data nasional saat ini masih menghadapi
 berbagai antara lain belum terintegrasinya Data secara
 optimal antarinstansi, belum seragamnya standar dan mekanisme
-pertukaran Data, serta belum adanya landasan hukum setingkat undang-undang y€rng secara komprehensif mengatur penyelenggaraan Satu Data
+pertukaran Data, serta belum adanya landasan hukum setingkat undang-undang yang secara komprehensif mengatur penyelenggaraan Satu Data
 Indonesia. Kondisi tersebut mengakibatkan Data yang dihasilkan oleh
 berbagai instansi belum sepenuhnya dapat dimanfaatkan secara terpadu
 dalam Perencanaan Pembangunan, pelaksanaan program, ataupun evaluasi
@@ -3058,11 +2912,10 @@ Undang-Undang ini hadir untuk membangun sistem tata kelola Data
 nasional yang terpadu melalui kebijakan Satu Data Indonesia yang
 kedaulatan Data. Pengaturan dalam Undang-Undang ini
 menegaskan pentingnya penyelenggaraan Data yang berbasis pada Standar
-Data, Metadata, Kode Referensi dan/ atau Data Induk, dan Interoperabilitas
+Data, Metadata, Kode Referensi dan/atau Data Induk, dan Interoperabilitas
 Data, dengan tetap kewenangan instansi masing-masing
 sebagai Produsen Data.
 Salah
-SK No327460A
 === HALAMAN 65 ===
 EEtrtrtrttrItrEEIItrEIA
 -2-Salah satu pokok pengaturan dalam Undang-Undang ini adalah
@@ -3089,7 +2942,7 @@ Dalam rangka menjamin kualitas dan keandalan Data, Undang-Undang ini menetapkan 
 kualitas Data, dan pengguna.an Metadata. Selain itu, diatur pula sistem Kode
 Referensi nasional untuk menjamin konsistensi identifikasi Data dalam
 pertukaran antarinstansi.
-Aspek pelindungan Data menjadi bagran penting dalam Undang-Undang ini, yang mencakup pengaturan mengenai klasifrkasi Data,
+Aspek pelindungan Data menjadi bagian penting dalam Undang-Undang ini, yang mencakup pengaturan mengenai klasifikasi Data,
 Pelindungan Data Pribadi, serta Data strategis nasional.
 Undang-Undang ini bahwa pada prinsipnya Data bersifat
 terbuka, tetapi akses terhadap Data dapat dibatasi secara
@@ -3107,15 +2960,11 @@ keadilan sosial, meningkatkan kualitas pelayanan publik, dan memperkuat
 ketahanan nasional.
 II.
 PASAL. .
-.
-SK No327438A
 === HALAMAN 66 ===
-rltl:-IltllllJEtrtrtrtrm
 III=I
 -3-II.
 PASAL DEMI PASAL
-Pasal
-1
+Pasal 1
 Cukup jelas.
 Pasal 2
 Huruf a
@@ -3155,12 +3004,9 @@ keberlangsungan layanan, serta memulihkan fungsi pengelolaan
 data secara cepat dan efektif dari gangguan, ancaman, kegagalan
 sistem, bencana, serangan siber, maupun risiko lainnya.
 Hurrf e. .
-.
-SK No327439A
 === HALAMAN 67 ===
-3
 -4-Huruf e
-Yang dimaksud dengan "asas kemutalhiran Data" adalah
+Yang dimaksud dengan "asas kemutakhiran Data" adalah
 pemrosesan, transmisi, dan penerimaan data atau informasi
 yang terjadi secara langsung, seketika, dan tanpa penundaan
 yang tidak wajar, pada saat peristiwa tersebut berlangsung.
@@ -3190,7 +3036,7 @@ dibagipakaikan sglagai dasar perencanaan, pelaksanaan, dan
 evaluasi pembangunan nasional secara tepat sasaran.
 Huruf i
 Yang dimaksud dengan "asas akuntabilitas" adalah
-penyelenggaraan SDI harus dapat dipertanggungiawabkan, baik
+penyelenggaraan SDI harus dapat dipertanggungjawabkan, baik
 secara hukum, teknis, maupun administratif untuk menjamin
 keandalan data serta mencegah manipulasi, dan setiap
 penyimpangan ditindak sesuai dengan ketentuan peraturan
@@ -3202,11 +3048,7 @@ penyelenggaraan SDI harus.memberikan ruang bagi masyarakat
 untuk berperan serta melalui mekanisme pengawasan,
 pemberian masukan, pelaporan, dan kontribusi data sukarela.
 Hurufk.
-.
-.
-SK No327440A
 === HALAMAN 68 ===
-t-l-{lrf:ITiXf\T;I-[f+il
 -5-Huruf k
 oasas
 Yang dimaksud dengan adil dan inklusil" adalah bahwa
@@ -3223,7 +3065,7 @@ Pasal 5
 Ayat (1)
 Yang dimaksud dengan "tunduk pada Kedaulatan Data
 Nasional' termasuk kewajiban melakukan pengelolaan,
-pemrosesan, dan/ atau penyimpanan data di yurisdiksi hukum
+pemrosesan, dan/atau penyimpanan data di yurisdiksi hukum
 Negara Kesatuan Republik Indonesia sesuai dengan ketentuan
 peraturan
 Ayat (2)
@@ -3236,7 +3078,7 @@ Pasal 8
 Cukup jelas.
 Pasal 9
 Cukup jelas.
-Pasal 1O
+Pasal 10
 Cukup jelas.
 Pasal 11
 Huruf a
@@ -3244,9 +3086,8 @@ Cukup jelas.
 Hurufb
 Cukup jelas.
 Hurufc...
-SK No 327441A
 === HALAMAN 69 ===
-REPUBLIK INDONES1A
+REPUREPUBLIK INDONESIA
 -6-Huruf c
 Yang dimaksud dengan "Data prioritas nasional" adalah Data
 strategis yang ditetapkan untuk mendukung perumusan
@@ -3286,8 +3127,6 @@ f
 Huruf
 Cukup jelas.
 Hurufg. .
-.
-SK No327424
 === HALAMAN 70 ===
 -7
 -
@@ -3324,7 +3163,7 @@ kebutuhan anggaran program, mengukur keberhasilan
 program, dan manfaat lainnya.
 Huruf b
 DDN sebagai rujukan utama antara lain digunakan untuk
-men5rusun target dan asumsi kebijakan fiskal, kerangka
+menyusun target dan asumsi kebijakan fiskal, kerangka
 ekonomi makro, dan penganggaran negara, serta dijadikan
 tolok ukur tercapainya target tersebut.
 Huruf c
@@ -3332,17 +3171,14 @@ Cukup jelas.
 Hurufd
 Cukup jelas.
 Hurufe . .
-.
-SK No 327,143 A
 === HALAMAN 71 ===
-il=llrf:TTfilT\Td-III4il
 -8-Huruf e
 DDN menjadi rujukan utama dalam penentuan sasaran
 target dalam distribusi bantuan sosial dan integrasi
 program pelindungan sosial.
 f
 Huruf
-DDN menjadi rujukan utama dalam p€nlrusunan
+DDN menjadi rujukan utama dalam penyusunan
 rekomendasi pengelolaan sumber daya strategis nasional
 dan penyusunan kebijakan bersifat lintas sektor untuk
 memanfaatkan sumber daya strategis nasional secara
@@ -3355,7 +3191,7 @@ Huruf i
 Cukup jelas.
 Hurufj
 Cukup jelas.
-PasaJ22
+Pasal 22
 Ayat (1)
 Huruf a
 Cukup jelas.
@@ -3363,7 +3199,7 @@ Huruf b
 Cukup jelas.
 Huruf c
 Yang dimaksud dengan "memenuhi Standar Data,
-Metadata, dan Kode Referensi dan/ atau Data IndulC
+Metadata, dan Kode Referensi dan/atau Data Induk
 adalah untuk memenuhi standar kualitas Data, seperti
 akurasi, kemutakhiran, konsistensi, keterbandingan, dan
 keterlacakan.
@@ -3379,15 +3215,12 @@ Huruf a
 Klaster kependudukan antara lain Data tentang jumlah,
 komposisi, persebaran, dan karakteristik penduduk.
 Hurufb. .
-.
-SK No327444A
 === HALAMAN 72 ===
-tit=izrlllrtlilNlitrNtrFlA
 -9-Hurufb
 Klaster sosial antara lain Data tentang kemiskinan,
 pendidikan, kesehatan, dan pelindungan sosial.
 Huruf c
-Klaster ekonomi antara lain Data tentang ekonomi malro,
+Klaster ekonomi antara lain Data tentang ekonomi makro,
 perdagangan, industri, dan investasi.
 Hurufd
 Klaster fiskal antara lain Data tentang Anggaran
@@ -3404,7 +3237,7 @@ Klaster sumber daya alam dan lingkungan hidup antara
 lain Data tentang kehutanan, kemaritiman, energi,
 sumber daya mineral, pertambangan, persampahan, dan
 emisi.
-Ayat (21
+Ayat (2)
 Cukup jelas.
 Ayat (3)
 Cukup jelas.
@@ -3421,19 +3254,18 @@ Huruf c
 Cukup jelas.
 Hurufd
 Yang dimaksud dengan "Data kependudukan" adalah data yang
-meliputi Data perseorangan dan/ atau Data agregat yang
+meliputi Data perseorangan dan/atau Data agregat yang
 terstruktur sebagai hasil dari kegiatan pendaftaran penduduk
 dan pencatatan sipil sebagaimana diatur dalam Undang-Undang
 mengenai Administrasi Kependudukan.
 Hurufe...
-SK No327445A
 === HALAMAN 73 ===
 N
 - 10-Huruf e
 Yang dimaksud dengan "Data administrasi" adalah Data yang
 dihasilkan, dikumpulkan, dan dicatat dalam rangka mendukung
 sistem , pelayanan publik,
-dan/ atau pembangunan nasional.
+dan/atau pembangunan nasional.
 f
 Huruf
 Cukup jelas.
@@ -3445,7 +3277,7 @@ Pasal 28
 Cukup jelas.
 Pasal 29
 Cukup jelas.
-Pasal 3O
+Pasal 30
 Cukup jelas.
 Pasal 31
 Cukup jelas.
@@ -3464,13 +3296,12 @@ Cukup jelas.
 Hurufb
 Cukup jelas.
 Hurufc. ..
-SK No 3272t46 A
 === HALAMAN 74 ===
 :l
 - 11-Huruf c
 Yang dimaksud dengan "sistem Data" adalah aplikasi,
 platform, portal, atau sistem basis data (database) yang
-dikelola oleh Produsen Data dan/ atau WaIi Data untuk
+dikelola oleh Produsen Data dan/atau Wali Data untuk
 mendukung Interoperabilitas Data, pertukaran Data, dan
 pemanfaatan Data.
 Ayat (3)
@@ -3507,21 +3338,20 @@ Pasal 42
 Cukup jelas.
 43...
 Pasal
-SK No 327,147 A
 === HALAMAN 75 ===
 N]
 -t2-Pasal 43
 Ayat (1)
 Yang dimaksud dengan "Data hidrospasial" adalah Data
-Geospasial mengenai lokasi, dimensi, dan/ atau karakteristik
+Geospasial mengenai lokasi, dimensi, dan/atau karakteristik
 objek dan fenomena pada wilayah perairan, yang meliputi
 permukaan air, kolom air, dasar perairan, dan tanah di
 bawahnya.
 Yang dimaksud dengan "Data terestrial" adalah Data Geospasial
-mengenai lokasi, dimensi, dan/ atau karakteristik objek dan
+mengenai lokasi, dimensi, dan/atau karakteristik objek dan
 fenomena pada wilayah daratan dan tanah di bawahnya.
 Yang dimaksud dengan "Data atmosfef adalah Data Geospasial
-mengenai lokasi, dimensi, dan/ atau karakteristik objek dan
+mengenai lokasi, dimensi, dan/atau karakteristik objek dan
 fenomena pada ruang di atas permukaan bumi.
 Ayat (2)
 Cukup jelas.
@@ -3530,8 +3360,8 @@ Cukup jelas.
 Ayat (4)
 Hurufa
 Yang dimaksud dengan "peta administratif adalah
-representasi informasi geospasial yang menggErmbarkan
-batas, pembagran, dan tingkatan administrasi
+representasi informasi geospasial yang menggambarkan
+batas, pembagian, dan tingkatan administrasi
 pemerintahan pada suatu wilayah tertentu.
 Huruf b
 Yang dimaksud dengan "peta ortofoto" adalah representasi
@@ -3550,16 +3380,14 @@ Yang dimaksud dengan infrastruktu/ adalah
 representasi informasi geospasial yang menunjukkan
 lokasi, sebaran, jaringan, dan karakteristik infrastruktur
 dalam suatu wilayah untuk mendukung perencanaan,
-.
 pengelolaan, dan pengambilan keputusan.
 Huruf e
-Yang dimaksud dengan "peta topograff adalah
+Yang dimaksud dengan "peta topografi adalah
 representasi informasi geospasial yang menggambarkan
 antara lain bentuk, ketinggian, relief, dan unsur
 permukaan bumi dalam suatu wilayah.
 44...
 Pasal
-SK No3274484
 === HALAMAN 76 ===
 ITK
 -13-Pasal 44
@@ -3601,8 +3429,6 @@ pemahaman antar instansi terhadap suatu objek Data,
 sehingga mencegah perbedaan interpretasi yang dapat
 menimbulkan ketidaksinkronan kebijakan.
 Hurufd. .
-.
-SK No327449A
 === HALAMAN 77 ===
 |.]
 -t4-Hurufd
@@ -3631,7 +3457,7 @@ dikumpulkan, yang menentukan relevansi temporal Data.
 Huruf c
 Yang dimaksud dengan "metode pengumpulan" adalah
 metode yang menjelaskan cara Data diperoleh, antara lain
-melalui sensus, sulei, pendataan partisipatif, atau
+melalui sensus, survei, pendataan partisipatif, atau
 penambangan Data.
 Hurufd
 Yang dimaksud dengan "cakupan wilayah" adalah
@@ -3651,7 +3477,6 @@ Cukup jelas.
 Ayat (3)
 Cukup jelas.
 Ayat(4)...
-SK No327450A
 === HALAMAN 78 ===
 rTK
 -15-Ayat (4)
@@ -3688,15 +3513,14 @@ Pasal 62
 Cukup jelas.
 63...
 Pasal
-SK No32745lA
 === HALAMAN 79 ===
 PRESIDEN
-REPUBLIK INDONESIA
+REPUREPUBLIK INDONESIA
 - 16-Pasal 63
 Ayat (1)
-Yang dimaksud dengan "teknologi mutalhir lainnya" adalah
+Yang dimaksud dengan "teknologi mutakhir lainnya" adalah
 teknologi terbaru yang mengikuti perkembangai ?::nan,
-teknologi, dan/ atau ilmu pengetahuan.
+teknologi, dan/atau ilmu pengetahuan.
 Ayat (2)
 Cukup jelas.
 Ayat (3)
@@ -3731,11 +3555,9 @@ Cukup jelas.
 Pasal
 Cukup jelas.
 PasalT2 . .
-.
-SK No327452A
 === HALAMAN 80 ===
 LIK
--17-PaseJ 72
+-17-Pasal 72
 Ayat (1)
 Cukup jelas.
 Ayat (2)
@@ -3762,7 +3584,7 @@ Pasal 75
 Cukup jelas.
 Pasal 76
 Cukup jelas.
-Pasd77
+Pasal 77
 Cukup jelas.
 Pasal 78
 Cukup jelas.
@@ -3770,11 +3592,8 @@ Pasal 79
 Cukup jelas.
 Pasal 80
 Cukup jelas.
-...
 Pasal 81
-SK No327453A
 === HALAMAN 81 ===
-tN
 - 18-Pasal 81
 Cukup jelas.
 Pasal 82
@@ -3800,19 +3619,17 @@ Ayat (1)
 Cukup jelas.
 Ayat (2)
 Yang dimaksud dengan "prinsip keamanan sejak
-(seanritg bg desrgnl adalah prinsip yang mengharuskan aspek
+(security by design) adalah prinsip yang mengharuskan aspek
 keamanan dipertimbangkan dan diterapkan sejak tahap
-perencanaan dErn perancangan, bukan diterapkan setelah sistem
+perencanaan dan perancangan, bukan diterapkan setelah sistem
 beroperasi.
 Yang dimaksud dengan "prinsip keamanan secara bawaan"
-lseanritg bg defailU adalah prinsip yang mengharuskan
+lsecurity by default) adalah prinsip yang mengharuskan
 konfigurasi awal sistem berada pada tingkat keamanan paling
 ketat tanpa memerlukan tindakan tambahan dari pengguna.
 Modifikasi dapat dilakukan apabila terdapat kebutuhan.
 Ayat(3)...
-SK No327454A
 === HALAMAN 82 ===
-TlIilIII'trIItrEIA
 - 19-Ayat (3)
 Cukup jelas.
 Ayat (4)
@@ -3840,8 +3657,8 @@ Cukup jelas.
 Pasal 93
 Ayat (1)
 Audit Keamanan Data dan audit kedaulatan Data dilakukan
-secara berkala untuk menilai efektivitas penerapErn Keamanan
-Data dan mengidentilikasi celah keamanan.
+secara berkala untuk menilai efektivitas penerapan Keamanan
+Data dan mengidentifikasi celah keamanan.
 Ayat (2)
 Cukup jelas.
 Ayat (3)
@@ -3854,8 +3671,6 @@ Pasal 95
 Hurufa
 Cukup jelas.
 Huruf b. .
-.
-SK No327455A
 === HALAMAN 83 ===
 -20-Hurufb
 Cukup jelas.
@@ -3896,8 +3711,6 @@ Cukup jelas.
 Pasal 103
 Cukup jelas.
 Pasal 104. .
-.
-SK No327456A
 === HALAMAN 84 ===
 -2L-Pasal 104
 Cukup jelas.
@@ -3932,7 +3745,6 @@ Pasal 118
 Cukup jelas.
 119...
 Pasal
-SK No327457A
 === HALAMAN 85 ===
 :TITTTNI-OItrtriA
 -22-Pasal 119
@@ -3966,10 +3778,7 @@ Cukup jelas.
 Pasal 133
 Cukup jelas.
 Pasal 134. .
-.
-SK No327458A
 === HALAMAN 86 ===
-RE;TTi]TTTTIT.ITIITItrS
 -23-Pasal 134
 Cukup jelas.
 Pasal 135
@@ -3987,13 +3796,12 @@ a. Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data
 Indonesia;
 b.
 Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan
-Ttansformasi Digitat dan Keterpaduan Layanan Digitaf Nasional;
+Transformasi Digitat dan Keterpaduan Layanan Digital Nasional;
 dan
 c. Peraturan Presiden Nomor 83 Tahun 2025 tentang Komite
-Percepatan Tlansformasi Digital Pemerintah.
-Pasal 14O
+Percepatan Transformasi Digital Pemerintah.
+Pasal 140
 Cukup jelas.
 Pasal 141
 Cukup jelas.
-TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7223
-SK No327459A
+TAMBAHAN LEMBARAN NEGARA REPUREPUBLIK INDONESIA NOMOR 7223

@@ -9,3 +9,4 @@
 | 11 | Fina | Menyusun 30 soal uji di `eval/` (25 terjawab + 5 tidak ada di dokumen) beserta kunci & halaman sumber. | Menunggu laporan | Menunggu laporan | Belum dimulai |
 | 11 | Daffarel | Menyiapkan kerangka skrip embedding, pilihan indeks vektor (`FAISS`/`ChromaDB`), dan pencarian dasar `top-k`. | Menunggu laporan | Menunggu laporan | Belum dimulai |
 | 11 | Rizqi | Merancang draf format jawaban bersitasi (dokumen + halaman) dan aturan penolakan skor rendah. | Menunggu laporan | Menunggu laporan | Belum dimulai |
+| 12 | Umar | Implementasi `src/index.py` & `src/search.py` (`BAAI/bge-m3` + ChromaDB), pembersihan OCR otomatis `UU_28_2026.txt` (952 fix) & `UU_27_2022.txt` (486 fix), potong ulang (`1.545`/`777` chunk), serta uji awal retrieval & threshold `0.55` | `src/index.py`, `src/search.py`, `data/processed/chunks_300.jsonl`, `data/processed/chunks_600.jsonl`, `docs/HANDOFF_STATE.md` | (isi jam kerja) |
